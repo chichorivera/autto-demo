@@ -1,0 +1,4 @@
+# Fotos originales descargadas: el paquete publica solo los WebP.
+photos/**/*.jpg
+__pycache__/
+.DS_Store

@@ -1,0 +1,6470 @@
+{
+ "format": 1,
+ "dealer": {
+  "name": "Autos Alerce",
+  "tagline": "Autos usados en Santiago",
+  "city": "Santiago",
+  "hours": "Lunes a viernes de 9:30 a 19:00 · Sábado de 10:00 a 14:00",
+  "brandColor": "#0E7C66",
+  "heroTitle": "Autos usados revisados, listos para transferir",
+  "heroSubtitle": "Precio publicado, fotos reales y financiamiento a tu medida. Escríbenos por WhatsApp y te respondemos en minutos."
+ },
+ "models": [
+  {
+   "brand": "toyota",
+   "model": "yaris",
+   "brandName": "Toyota",
+   "modelName": "Yaris",
+   "body": "hatchback",
+   "doors": 5,
+   "years": [
+    2015,
+    2020
+   ],
+   "price": 12490000,
+   "weight": 6,
+   "versions": [
+    {
+     "name": "GLi 1.5",
+     "engineCc": 1496,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "GLi 1.5 CVT",
+     "engineCc": 1496,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.08
+    },
+    {
+     "name": "Sport 1.5 CVT",
+     "engineCc": 1496,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.15
+    }
+   ],
+   "sets": [
+    {
+     "id": "toyota-yaris-2",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/toyota-yaris/2-1.webp",
+       "width": 1600,
+       "height": 936,
+       "credit": {
+        "title": "Toyota Yaris Hybrid (XP210) 1X7A0353.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Yaris_Hybrid_(XP210)_1X7A0353.jpg"
+       }
+      },
+      {
+       "file": "photos/toyota-yaris/2-2.webp",
+       "width": 1600,
+       "height": 966,
+       "credit": {
+        "title": "Toyota Yaris Hybrid (XP210) 1X7A0354.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Yaris_Hybrid_(XP210)_1X7A0354.jpg"
+       }
+      },
+      {
+       "file": "photos/toyota-yaris/2-3.webp",
+       "width": 1600,
+       "height": 1002,
+       "credit": {
+        "title": "Toyota Yaris Hybrid (XP210) 1X7A0366.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Yaris_Hybrid_(XP210)_1X7A0366.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "toyota",
+   "model": "corolla",
+   "brandName": "Toyota",
+   "modelName": "Corolla",
+   "body": "sedan",
+   "doors": 4,
+   "years": [
+    2019,
+    2024
+   ],
+   "price": 19990000,
+   "weight": 7,
+   "versions": [
+    {
+     "name": "XLi 2.0 CVT",
+     "engineCc": 1987,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "XEi 2.0 CVT",
+     "engineCc": 1987,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.1
+    },
+    {
+     "name": "Hybrid SEG 1.8",
+     "engineCc": 1798,
+     "fuel": "hibrido",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.22
+    }
+   ],
+   "sets": [
+    {
+     "id": "toyota-corolla-1",
+     "color": "Gris oscuro",
+     "photos": [
+      {
+       "file": "photos/toyota-corolla/1-1.webp",
+       "width": 1600,
+       "height": 1090,
+       "credit": {
+        "title": "Toyota Corolla sedan E210 hydrid.jpg",
+        "author": "Mateusmatsuda",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_sedan_E210_hydrid.jpg"
+       }
+      },
+      {
+       "file": "photos/toyota-corolla/1-2.webp",
+       "width": 1600,
+       "height": 1048,
+       "credit": {
+        "title": "Toyota Corolla E210 sedan hybrid rear.jpg",
+        "author": "Mateusmatsuda",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_E210_sedan_hybrid_rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "toyota-corolla-4",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/toyota-corolla/4-1.webp",
+       "width": 1600,
+       "height": 1098,
+       "credit": {
+        "title": "TOYOTA COROLLA SEDAN (E210) China (14).jpg",
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:TOYOTA_COROLLA_SEDAN_(E210)_China_(14).jpg"
+       }
+      },
+      {
+       "file": "photos/toyota-corolla/4-2.webp",
+       "width": 1600,
+       "height": 908,
+       "credit": {
+        "title": "TOYOTA COROLLA SEDAN (E210) China (15).jpg",
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:TOYOTA_COROLLA_SEDAN_(E210)_China_(15).jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "toyota",
+   "model": "corolla-cross",
+   "brandName": "Toyota",
+   "modelName": "Corolla Cross",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2021,
+    2025
+   ],
+   "price": 24490000,
+   "weight": 5,
+   "versions": [
+    {
+     "name": "XLi 2.0 CVT",
+     "engineCc": 1987,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "XEi 2.0 CVT",
+     "engineCc": 1987,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.08
+    },
+    {
+     "name": "Hybrid 1.8",
+     "engineCc": 1798,
+     "fuel": "hibrido",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.18
+    }
+   ],
+   "sets": [
+    {
+     "id": "toyota-corolla-cross-1",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/toyota-corolla-cross/1-1.webp",
+       "width": 1600,
+       "height": 918,
+       "credit": {
+        "title": "2022 Toyota Corolla Cross L AWD, Front Left, 11-21-2021.jpg",
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Toyota_Corolla_Cross_L_AWD,_Front_Left,_11-21-2021.jpg"
+       }
+      },
+      {
+       "file": "photos/toyota-corolla-cross/1-2.webp",
+       "width": 1600,
+       "height": 989,
+       "credit": {
+        "title": "2022 Toyota Corolla Cross L FWD, Front Left, 11-21-2021.jpg",
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Toyota_Corolla_Cross_L_FWD,_Front_Left,_11-21-2021.jpg"
+       }
+      },
+      {
+       "file": "photos/toyota-corolla-cross/1-3.webp",
+       "width": 1600,
+       "height": 923,
+       "credit": {
+        "title": "2022 Toyota Corolla Cross L AWD, Rear Right, 11-21-2021.jpg",
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Toyota_Corolla_Cross_L_AWD,_Rear_Right,_11-21-2021.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "toyota-corolla-cross-2",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/toyota-corolla-cross/2-1.webp",
+       "width": 1600,
+       "height": 874,
+       "credit": {
+        "title": "Toyota Corolla Cross GR Sport (front).jpg",
+        "author": "JustAnotherCarDesigner",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Cross_GR_Sport_(front).jpg"
+       }
+      },
+      {
+       "file": "photos/toyota-corolla-cross/2-2.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Toyota Corolla Cross GR Sport 001.jpg",
+        "author": "JustAnotherCarDesigner",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Cross_GR_Sport_001.jpg"
+       }
+      },
+      {
+       "file": "photos/toyota-corolla-cross/2-3.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Toyota Corolla Cross GR Sport 002.jpg",
+        "author": "JustAnotherCarDesigner",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Cross_GR_Sport_002.jpg"
+       }
+      },
+      {
+       "file": "photos/toyota-corolla-cross/2-4.webp",
+       "width": 1600,
+       "height": 850,
+       "credit": {
+        "title": "Toyota Corolla Cross GR Sport (rear).jpg",
+        "author": "JustAnotherCarDesigner",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Cross_GR_Sport_(rear).jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "toyota-corolla-cross-4",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/toyota-corolla-cross/4-1.webp",
+       "width": 1600,
+       "height": 900,
+       "credit": {
+        "title": "2020 Toyota Corolla Cross - Front.jpg",
+        "author": "Areaseven",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Toyota_Corolla_Cross_-_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/toyota-corolla-cross/4-2.webp",
+       "width": 1600,
+       "height": 899,
+       "credit": {
+        "title": "2020 Toyota Corolla Cross - Side.jpg",
+        "author": "Areaseven",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Toyota_Corolla_Cross_-_Side.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "toyota",
+   "model": "rav4",
+   "brandName": "Toyota",
+   "modelName": "RAV4",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2019,
+    2025
+   ],
+   "price": 29990000,
+   "weight": 6,
+   "versions": [
+    {
+     "name": "LE 2.0 CVT 4x2",
+     "engineCc": 1987,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "XLE 2.0 CVT AWD",
+     "engineCc": 1987,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "awd",
+     "factor": 1.12
+    },
+    {
+     "name": "Hybrid Limited 2.5 AWD",
+     "engineCc": 2487,
+     "fuel": "hibrido",
+     "transmission": "automatica",
+     "drivetrain": "awd",
+     "factor": 1.3
+    }
+   ],
+   "sets": [
+    {
+     "id": "toyota-rav4-3",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/toyota-rav4/3-1.webp",
+       "width": 1600,
+       "height": 965,
+       "credit": {
+        "title": "Toyota RAV4 Plug-in Hybrid GR Sport IMG 9891.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_RAV4_Plug-in_Hybrid_GR_Sport_IMG_9891.jpg"
+       }
+      },
+      {
+       "file": "photos/toyota-rav4/3-2.webp",
+       "width": 1600,
+       "height": 1140,
+       "credit": {
+        "title": "Toyota RAV4 Plug-in Hybrid GR Sport IMG 9896.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_RAV4_Plug-in_Hybrid_GR_Sport_IMG_9896.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "toyota-rav4-4",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/toyota-rav4/4-1.webp",
+       "width": 1600,
+       "height": 872,
+       "credit": {
+        "title": "TOYOTA RAV4 (XA50) China (23).jpg",
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:TOYOTA_RAV4_(XA50)_China_(23).jpg"
+       }
+      },
+      {
+       "file": "photos/toyota-rav4/4-2.webp",
+       "width": 1600,
+       "height": 935,
+       "credit": {
+        "title": "TOYOTA RAV4 (XA50) China (24).jpg",
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:TOYOTA_RAV4_(XA50)_China_(24).jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "toyota",
+   "model": "hilux",
+   "brandName": "Toyota",
+   "modelName": "Hilux",
+   "body": "camioneta",
+   "doors": 4,
+   "years": [
+    2016,
+    2025
+   ],
+   "price": 27990000,
+   "weight": 8,
+   "versions": [
+    {
+     "name": "DX 2.4 4x2",
+     "engineCc": 2393,
+     "fuel": "diesel",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "SR 2.4 4x4",
+     "engineCc": 2393,
+     "fuel": "diesel",
+     "transmission": "manual",
+     "drivetrain": "4x4",
+     "factor": 1.15
+    },
+    {
+     "name": "SRV 2.8 AT 4x4",
+     "engineCc": 2755,
+     "fuel": "diesel",
+     "transmission": "automatica",
+     "drivetrain": "4x4",
+     "factor": 1.35
+    }
+   ],
+   "sets": [
+    {
+     "id": "toyota-hilux-2",
+     "color": "Gris oscuro",
+     "photos": [
+      {
+       "file": "photos/toyota-hilux/2-1.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Toyota Hilux 4x2 G (CAA-9105) Front.jpg",
+        "author": "Captainmorlypogi1959",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Hilux_4x2_G_(CAA-9105)_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/toyota-hilux/2-2.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Toyota Hilux 4x2 G (CAA-9105) Rear.jpg",
+        "author": "Captainmorlypogi1959",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Hilux_4x2_G_(CAA-9105)_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "toyota-hilux-4",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/toyota-hilux/4-1.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Toyota Hilux GUN126 2.8 GR Sport Emotional Red - front.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Hilux_GUN126_2.8_GR_Sport_Emotional_Red_-_front.jpg"
+       }
+      },
+      {
+       "file": "photos/toyota-hilux/4-2.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Toyota Hilux GUN126 2.8 GR Sport Emotional Red - rear.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Hilux_GUN126_2.8_GR_Sport_Emotional_Red_-_rear.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "toyota",
+   "model": "land-cruiser-prado",
+   "brandName": "Toyota",
+   "modelName": "Land Cruiser Prado",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2014,
+    2023
+   ],
+   "price": 54990000,
+   "weight": 2,
+   "versions": [
+    {
+     "name": "TX 2.8 AT",
+     "engineCc": 2755,
+     "fuel": "diesel",
+     "transmission": "automatica",
+     "drivetrain": "4x4",
+     "factor": 1.0
+    },
+    {
+     "name": "VX 2.8 AT",
+     "engineCc": 2755,
+     "fuel": "diesel",
+     "transmission": "automatica",
+     "drivetrain": "4x4",
+     "factor": 1.15
+    }
+   ],
+   "sets": [
+    {
+     "id": "toyota-land-cruiser-prado-3",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/toyota-land-cruiser-prado/3-1.webp",
+       "width": 1600,
+       "height": 1067,
+       "credit": {
+        "title": "Toyota Land Cruiser Prado TJA250 2.4 Turbo Avant Garde Bronze 01.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_Prado_TJA250_2.4_Turbo_Avant_Garde_Bronze_01.jpg"
+       }
+      },
+      {
+       "file": "photos/toyota-land-cruiser-prado/3-2.webp",
+       "width": 1600,
+       "height": 1067,
+       "credit": {
+        "title": "Toyota Land Cruiser Prado TJA250 2.4 Turbo Avant Garde Bronze 02.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_Prado_TJA250_2.4_Turbo_Avant_Garde_Bronze_02.jpg"
+       }
+      },
+      {
+       "file": "photos/toyota-land-cruiser-prado/3-3.webp",
+       "width": 1600,
+       "height": 1067,
+       "credit": {
+        "title": "Toyota Land Cruiser Prado TJA250 2.4 Turbo Avant Garde Bronze 03.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_Prado_TJA250_2.4_Turbo_Avant_Garde_Bronze_03.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "toyota-land-cruiser-prado-4",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/toyota-land-cruiser-prado/4-1.webp",
+       "width": 1600,
+       "height": 1142,
+       "credit": {
+        "title": "2024 Toyota Land Cruiser Prado 2.4 Turbo in Avant Garde Bronze, front left.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Land_Cruiser_Prado_2.4_Turbo_in_Avant_Garde_Bronze,_front_left.jpg"
+       }
+      },
+      {
+       "file": "photos/toyota-land-cruiser-prado/4-2.webp",
+       "width": 1600,
+       "height": 1142,
+       "credit": {
+        "title": "2024 Toyota Land Cruiser Prado 2.4 Turbo in Avant Garde Bronze, rear left.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Land_Cruiser_Prado_2.4_Turbo_in_Avant_Garde_Bronze,_rear_left.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "suzuki",
+   "model": "swift",
+   "brandName": "Suzuki",
+   "modelName": "Swift",
+   "body": "hatchback",
+   "doors": 5,
+   "years": [
+    2018,
+    2024
+   ],
+   "price": 10990000,
+   "weight": 7,
+   "versions": [
+    {
+     "name": "GL 1.2",
+     "engineCc": 1197,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "GLX 1.2 AT",
+     "engineCc": 1197,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.1
+    },
+    {
+     "name": "Sport 1.4 Turbo",
+     "engineCc": 1373,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.3
+    }
+   ],
+   "sets": [
+    {
+     "id": "suzuki-swift-1",
+     "color": "Azul",
+     "photos": [
+      {
+       "file": "photos/suzuki-swift/1-1.webp",
+       "width": 1600,
+       "height": 856,
+       "credit": {
+        "title": "2018 Suzuki Swift SZ5 Boosterjet SHVS 1.0 Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Suzuki_Swift_SZ5_Boosterjet_SHVS_1.0_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-swift/1-2.webp",
+       "width": 1600,
+       "height": 868,
+       "credit": {
+        "title": "2018 Suzuki Swift SZ5 Boosterjet SHVS 1.0 Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Suzuki_Swift_SZ5_Boosterjet_SHVS_1.0_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "suzuki-swift-2",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/suzuki-swift/2-1.webp",
+       "width": 1600,
+       "height": 1065,
+       "credit": {
+        "title": "2020 Suzuki Swift Facelift IMG 1880.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Suzuki_Swift_Facelift_IMG_1880.jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-swift/2-2.webp",
+       "width": 1600,
+       "height": 982,
+       "credit": {
+        "title": "2020 Suzuki Swift Facelift IMG 1881.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Suzuki_Swift_Facelift_IMG_1881.jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-swift/2-3.webp",
+       "width": 1600,
+       "height": 1065,
+       "credit": {
+        "title": "2020 Suzuki Swift Facelift IMG 1884.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Suzuki_Swift_Facelift_IMG_1884.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "suzuki-swift-3",
+     "color": "Verde menta",
+     "photos": [
+      {
+       "file": "photos/suzuki-swift/3-1.webp",
+       "width": 1600,
+       "height": 1069,
+       "credit": {
+        "title": "Suzuki Swift (2024) hybrid DSC 7921.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_(2024)_hybrid_DSC_7921.jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-swift/3-2.webp",
+       "width": 1600,
+       "height": 942,
+       "credit": {
+        "title": "Suzuki Swift (2024) hybrid DSC 7922.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_(2024)_hybrid_DSC_7922.jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-swift/3-3.webp",
+       "width": 1600,
+       "height": 1069,
+       "credit": {
+        "title": "Suzuki Swift (2024) hybrid DSC 7923.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_(2024)_hybrid_DSC_7923.jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-swift/3-4.webp",
+       "width": 1600,
+       "height": 980,
+       "credit": {
+        "title": "Suzuki Swift (2024) hybrid DSC 7924.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_(2024)_hybrid_DSC_7924.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "suzuki-swift-4",
+     "color": "Naranjo",
+     "photos": [
+      {
+       "file": "photos/suzuki-swift/4-1.webp",
+       "width": 1600,
+       "height": 865,
+       "credit": {
+        "title": "2017 Suzuki Swift SZ-L (10503).jpg",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Suzuki_Swift_SZ-L_(10503).jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-swift/4-2.webp",
+       "width": 1600,
+       "height": 953,
+       "credit": {
+        "title": "2017 Suzuki Swift SZ-L (23498).jpg",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Suzuki_Swift_SZ-L_(23498).jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-swift/4-3.webp",
+       "width": 1600,
+       "height": 884,
+       "credit": {
+        "title": "2017 Suzuki Swift SZ-L (70320).jpg",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Suzuki_Swift_SZ-L_(70320).jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-swift/4-4.webp",
+       "width": 1600,
+       "height": 875,
+       "credit": {
+        "title": "2017 Suzuki Swift SZ-L (78224).jpg",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Suzuki_Swift_SZ-L_(78224).jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "suzuki",
+   "model": "baleno",
+   "brandName": "Suzuki",
+   "modelName": "Baleno",
+   "body": "hatchback",
+   "doors": 5,
+   "years": [
+    2016,
+    2022
+   ],
+   "price": 10490000,
+   "weight": 4,
+   "versions": [
+    {
+     "name": "GL 1.4",
+     "engineCc": 1373,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "GLX 1.4 AT",
+     "engineCc": 1373,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.1
+    }
+   ],
+   "sets": [
+    {
+     "id": "suzuki-baleno-1",
+     "color": "Gris oscuro",
+     "photos": [
+      {
+       "file": "photos/suzuki-baleno/1-1.webp",
+       "width": 1600,
+       "height": 880,
+       "credit": {
+        "title": "Suzuki Baleno Hatchback (front).jpg",
+        "author": "Sabung.hamster aka Everyone Sinks Starco aka BxHxTxCx",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Baleno_Hatchback_(front).jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-baleno/1-2.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Suzuki Baleno Hatchback (belakang).jpg",
+        "author": "Sabung.hamster aka Everyone Sinks Starco aka BxHxTxCx",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Baleno_Hatchback_(belakang).jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-baleno/1-3.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Suzuki Baleno Hatchback (depan).jpg",
+        "author": "Sabung.hamster aka Everyone Sinks Starco aka BxHxTxCx",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Baleno_Hatchback_(depan).jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-baleno/1-4.webp",
+       "width": 1600,
+       "height": 908,
+       "credit": {
+        "title": "Suzuki Baleno Hatchback (rear).jpg",
+        "author": "Sabung.hamster aka Everyone Sinks Starco aka BxHxTxCx",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Baleno_Hatchback_(rear).jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "suzuki-baleno-2",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/suzuki-baleno/2-1.webp",
+       "width": 1600,
+       "height": 813,
+       "credit": {
+        "title": "2017 Suzuki Baleno SZ3 Dualjet 1.2 Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Suzuki_Baleno_SZ3_Dualjet_1.2_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-baleno/2-2.webp",
+       "width": 1600,
+       "height": 859,
+       "credit": {
+        "title": "2017 Suzuki Baleno SZ3 Dualjet 1.2 Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Suzuki_Baleno_SZ3_Dualjet_1.2_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "suzuki-baleno-3",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/suzuki-baleno/3-1.webp",
+       "width": 1600,
+       "height": 952,
+       "credit": {
+        "title": "2020 Suzuki Baleno GL 1.4 (front).jpg",
+        "author": "Haysnawri10",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Suzuki_Baleno_GL_1.4_(front).jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-baleno/3-2.webp",
+       "width": 1600,
+       "height": 944,
+       "credit": {
+        "title": "2020 Suzuki Baleno GL 1.4 (rear).jpg",
+        "author": "Haysnawri10",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Suzuki_Baleno_GL_1.4_(rear).jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "suzuki-baleno-4",
+     "color": "Azul",
+     "photos": [
+      {
+       "file": "photos/suzuki-baleno/4-1.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Suzuki BALENO XG (DBA-WB32S) front.JPG",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_BALENO_XG_(DBA-WB32S)_front.JPG"
+       }
+      },
+      {
+       "file": "photos/suzuki-baleno/4-2.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Suzuki BALENO XG (DBA-WB32S) rear.JPG",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_BALENO_XG_(DBA-WB32S)_rear.JPG"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "suzuki",
+   "model": "vitara",
+   "brandName": "Suzuki",
+   "modelName": "Vitara",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2016,
+    2024
+   ],
+   "price": 16490000,
+   "weight": 5,
+   "versions": [
+    {
+     "name": "GL 1.6",
+     "engineCc": 1586,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "GLX 1.6 AT",
+     "engineCc": 1586,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.1
+    },
+    {
+     "name": "GLX 1.4 Turbo AllGrip",
+     "engineCc": 1373,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "awd",
+     "factor": 1.25
+    }
+   ],
+   "sets": [
+    {
+     "id": "suzuki-vitara-3",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/suzuki-vitara/3-1.webp",
+       "width": 1600,
+       "height": 1003,
+       "credit": {
+        "title": "2019 Suzuki Vitara facelift Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Suzuki_Vitara_facelift_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-vitara/3-2.webp",
+       "width": 1600,
+       "height": 1059,
+       "credit": {
+        "title": "2019 Suzuki Vitara facelift Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Suzuki_Vitara_facelift_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "suzuki-vitara-4",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/suzuki-vitara/4-1.webp",
+       "width": 1600,
+       "height": 869,
+       "credit": {
+        "title": "Suzuki Vitara Turbo, 2018 front.jpg",
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Vitara_Turbo,_2018_front.jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-vitara/4-2.webp",
+       "width": 1600,
+       "height": 884,
+       "credit": {
+        "title": "Suzuki Vitara Turbo, 2018 rear.jpg",
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Vitara_Turbo,_2018_rear.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "suzuki",
+   "model": "jimny",
+   "brandName": "Suzuki",
+   "modelName": "Jimny",
+   "body": "suv",
+   "doors": 3,
+   "years": [
+    2019,
+    2025
+   ],
+   "price": 19990000,
+   "weight": 4,
+   "versions": [
+    {
+     "name": "GLX 1.5 4x4",
+     "engineCc": 1462,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x4",
+     "factor": 1.0
+    },
+    {
+     "name": "GLX 1.5 AT 4x4",
+     "engineCc": 1462,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x4",
+     "factor": 1.08
+    }
+   ],
+   "sets": [
+    {
+     "id": "suzuki-jimny-1",
+     "color": "Celeste",
+     "photos": [
+      {
+       "file": "photos/suzuki-jimny/1-1.webp",
+       "width": 1600,
+       "height": 851,
+       "credit": {
+        "title": "2019 Suzuki Jimny SZ5 4X4 Automatic 1.5 Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Suzuki_Jimny_SZ5_4X4_Automatic_1.5_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-jimny/1-2.webp",
+       "width": 1600,
+       "height": 898,
+       "credit": {
+        "title": "2019 Suzuki Jimny SZ5 4X4 Automatic 1.5 (1).jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Suzuki_Jimny_SZ5_4X4_Automatic_1.5_(1).jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-jimny/1-3.webp",
+       "width": 1600,
+       "height": 899,
+       "credit": {
+        "title": "2019 Suzuki Jimny SZ5 4X4 Automatic 1.5.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Suzuki_Jimny_SZ5_4X4_Automatic_1.5.jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-jimny/1-4.webp",
+       "width": 1600,
+       "height": 924,
+       "credit": {
+        "title": "2019 Suzuki Jimny SZ5 4X4 Automatic 1.5 Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Suzuki_Jimny_SZ5_4X4_Automatic_1.5_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "suzuki-jimny-2",
+     "color": "Verde lima",
+     "photos": [
+      {
+       "file": "photos/suzuki-jimny/2-1.webp",
+       "width": 1600,
+       "height": 1191,
+       "credit": {
+        "title": "Suzuki Jimny SIERRA JC (3BA-JB74W-GJCR-J) front.jpg",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_SIERRA_JC_(3BA-JB74W-GJCR-J)_front.jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-jimny/2-3.webp",
+       "width": 1600,
+       "height": 1182,
+       "credit": {
+        "title": "Suzuki Jimny SIERRA JC (3BA-JB74W-GJCR-J) rear.jpg",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_SIERRA_JC_(3BA-JB74W-GJCR-J)_rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "suzuki-jimny-4",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/suzuki-jimny/4-1.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Suzuki Jimny XG (3BA-JB64W) front.jpg",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_XG_(3BA-JB64W)_front.jpg"
+       }
+      },
+      {
+       "file": "photos/suzuki-jimny/4-2.webp",
+       "width": 1600,
+       "height": 1182,
+       "credit": {
+        "title": "Suzuki Jimny XG (3BA-JB64W) rear.jpg",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_XG_(3BA-JB64W)_rear.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "chevrolet",
+   "model": "onix",
+   "brandName": "Chevrolet",
+   "modelName": "Onix",
+   "body": "sedan",
+   "doors": 4,
+   "years": [
+    2020,
+    2025
+   ],
+   "price": 12490000,
+   "weight": 6,
+   "versions": [
+    {
+     "name": "LT 1.0 Turbo",
+     "engineCc": 999,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Premier 1.0 Turbo AT",
+     "engineCc": 999,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.18
+    }
+   ],
+   "sets": [
+    {
+     "id": "chevrolet-onix-1",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/chevrolet-onix/1-1.webp",
+       "width": 1600,
+       "height": 1017,
+       "credit": {
+        "title": "2022 Chevrolet Onix Plus 1.0 Premier (front).jpg",
+        "author": "Just a Man",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Chevrolet_Onix_Plus_1.0_Premier_(front).jpg"
+       }
+      },
+      {
+       "file": "photos/chevrolet-onix/1-2.webp",
+       "width": 1600,
+       "height": 1056,
+       "credit": {
+        "title": "2021 Chevrolet Onix Plus 1.2 LT.jpg",
+        "author": "Just a Man",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Onix_Plus_1.2_LT.jpg"
+       }
+      },
+      {
+       "file": "photos/chevrolet-onix/1-4.webp",
+       "width": 1600,
+       "height": 993,
+       "credit": {
+        "title": "2023 Chevrolet Onix 1.2 Ecotec MT.jpg",
+        "author": "Just a Man",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Chevrolet_Onix_1.2_Ecotec_MT.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "chevrolet-onix-2",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/chevrolet-onix/2-1.webp",
+       "width": 1600,
+       "height": 965,
+       "credit": {
+        "title": "2019 SAIC-GM Chevrolet Onix (front).jpg",
+        "author": "User3204",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_SAIC-GM_Chevrolet_Onix_(front).jpg"
+       }
+      },
+      {
+       "file": "photos/chevrolet-onix/2-2.webp",
+       "width": 1600,
+       "height": 948,
+       "credit": {
+        "title": "2019 SAIC-GM Chevrolet Onix (rear).jpg",
+        "author": "User3204",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_SAIC-GM_Chevrolet_Onix_(rear).jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "chevrolet-onix-3",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/chevrolet-onix/3-1.webp",
+       "width": 1600,
+       "height": 900,
+       "credit": {
+        "title": "2021 Chevrolet Onix Sedan 1.0 Premier Turbo (Colombia) front view.png",
+        "author": "Autosdeprimera",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Onix_Sedan_1.0_Premier_Turbo_(Colombia)_front_view.png"
+       }
+      },
+      {
+       "file": "photos/chevrolet-onix/3-2.webp",
+       "width": 1600,
+       "height": 961,
+       "credit": {
+        "title": "2021 Chevrolet Onix Sedan 1.0 Premier Turbo (Colombia) rear view.png",
+        "author": "Autosdeprimera",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Onix_Sedan_1.0_Premier_Turbo_(Colombia)_rear_view.png"
+       }
+      }
+     ]
+    },
+    {
+     "id": "chevrolet-onix-4",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/chevrolet-onix/4-1.webp",
+       "width": 1600,
+       "height": 903,
+       "credit": {
+        "title": "2022 Chevrolet Onix Turbo LTZ (Chile) front view (cropped).jpg",
+        "author": "RL GNZLZ",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Chevrolet_Onix_Turbo_LTZ_(Chile)_front_view_(cropped).jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "chevrolet",
+   "model": "tracker",
+   "brandName": "Chevrolet",
+   "modelName": "Tracker",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2020,
+    2025
+   ],
+   "price": 17990000,
+   "weight": 5,
+   "versions": [
+    {
+     "name": "LT 1.2 Turbo",
+     "engineCc": 1199,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Premier 1.2 Turbo AT",
+     "engineCc": 1199,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.2
+    }
+   ],
+   "sets": [
+    {
+     "id": "chevrolet-tracker-1",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/chevrolet-tracker/1-1.webp",
+       "width": 1600,
+       "height": 980,
+       "credit": {
+        "title": "2022 Chevrolet Tracker 1.2 Turbo LTZ, front (Argentina).jpg",
+        "author": "Maxi-Napo-99",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Chevrolet_Tracker_1.2_Turbo_LTZ,_front_(Argentina).jpg"
+       }
+      },
+      {
+       "file": "photos/chevrolet-tracker/1-2.webp",
+       "width": 1600,
+       "height": 1115,
+       "credit": {
+        "title": "2022 Chevrolet Tracker 1.2 Turbo LTZ, rear (Argentina).jpg",
+        "author": "Maxi-Napo-99",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Chevrolet_Tracker_1.2_Turbo_LTZ,_rear_(Argentina).jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "chevrolet-tracker-2",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/chevrolet-tracker/2-1.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "2024 Chevrolet Tracker 1.0 LS in Sharkskin Metallic, front left, 06-09-2024.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Tracker_1.0_LS_in_Sharkskin_Metallic,_front_left,_06-09-2024.jpg"
+       }
+      },
+      {
+       "file": "photos/chevrolet-tracker/2-2.webp",
+       "width": 1600,
+       "height": 1000,
+       "credit": {
+        "title": "2024 Chevrolet Tracker 1.0 LS in Sharkskin Metallic, rear left, 06-09-2024.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Tracker_1.0_LS_in_Sharkskin_Metallic,_rear_left,_06-09-2024.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "chevrolet-tracker-4",
+     "color": "Azul",
+     "photos": [
+      {
+       "file": "photos/chevrolet-tracker/4-1.webp",
+       "width": 1600,
+       "height": 800,
+       "credit": {
+        "title": "Chevrolet Tracker 2021 (front) (cropped).png",
+        "author": "Autosdeprimera",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Tracker_2021_(front)_(cropped).png"
+       }
+      },
+      {
+       "file": "photos/chevrolet-tracker/4-2.webp",
+       "width": 1600,
+       "height": 916,
+       "credit": {
+        "title": "Chevrolet Tracker 2021 (front).png",
+        "author": "Autosdeprimera",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Tracker_2021_(front).png"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "chevrolet",
+   "model": "colorado",
+   "brandName": "Chevrolet",
+   "modelName": "Colorado",
+   "body": "camioneta",
+   "doors": 4,
+   "years": [
+    2017,
+    2023
+   ],
+   "price": 27490000,
+   "weight": 3,
+   "versions": [
+    {
+     "name": "LT 2.8 4x2",
+     "engineCc": 2776,
+     "fuel": "diesel",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "High Country 2.8 AT 4x4",
+     "engineCc": 2776,
+     "fuel": "diesel",
+     "transmission": "automatica",
+     "drivetrain": "4x4",
+     "factor": 1.3
+    }
+   ],
+   "sets": [
+    {
+     "id": "chevrolet-colorado-1",
+     "color": "Gris oscuro",
+     "photos": [
+      {
+       "file": "photos/chevrolet-colorado/1-1.webp",
+       "width": 1600,
+       "height": 1197,
+       "credit": {
+        "title": "Chevrolet Colorado P4250869.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Colorado_P4250869.jpg"
+       }
+      },
+      {
+       "file": "photos/chevrolet-colorado/1-2.webp",
+       "width": 1600,
+       "height": 1198,
+       "credit": {
+        "title": "Chevrolet Colorado Back P4250870.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Colorado_Back_P4250870.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "hyundai",
+   "model": "accent",
+   "brandName": "Hyundai",
+   "modelName": "Accent",
+   "body": "sedan",
+   "doors": 4,
+   "years": [
+    2014,
+    2019
+   ],
+   "price": 12990000,
+   "weight": 6,
+   "versions": [
+    {
+     "name": "GL 1.4",
+     "engineCc": 1368,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "GLS 1.6 AT",
+     "engineCc": 1591,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.15
+    }
+   ],
+   "sets": [
+    {
+     "id": "hyundai-accent-1",
+     "color": "Amarillo",
+     "photos": [
+      {
+       "file": "photos/hyundai-accent/1-1.webp",
+       "width": 1600,
+       "height": 899,
+       "credit": {
+        "title": "Yellow 2019 Hyundai Accent Sport hatchback – Fremantle 10.09.20 front.jpg",
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yellow_2019_Hyundai_Accent_Sport_hatchback_%E2%80%93_Fremantle_10.09.20_front.jpg"
+       }
+      },
+      {
+       "file": "photos/hyundai-accent/1-2.webp",
+       "width": 1600,
+       "height": 975,
+       "credit": {
+        "title": "Yellow 2019 Hyundai Accent Sport hatchback – Fremantle 10.09.20 rear.jpg",
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yellow_2019_Hyundai_Accent_Sport_hatchback_%E2%80%93_Fremantle_10.09.20_rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hyundai-accent-4",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/hyundai-accent/4-1.webp",
+       "width": 1600,
+       "height": 1001,
+       "credit": {
+        "title": "00 HYUNDAI ACCENT WIT 1.jpg",
+        "author": "Benespit",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:00_HYUNDAI_ACCENT_WIT_1.jpg"
+       }
+      },
+      {
+       "file": "photos/hyundai-accent/4-2.webp",
+       "width": 1600,
+       "height": 973,
+       "credit": {
+        "title": "00 HYUNDAI ACCENT WIT 2.jpg",
+        "author": "Benespit",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:00_HYUNDAI_ACCENT_WIT_2.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "hyundai",
+   "model": "grand-i10",
+   "brandName": "Hyundai",
+   "modelName": "Grand i10",
+   "body": "hatchback",
+   "doors": 5,
+   "years": [
+    2015,
+    2022
+   ],
+   "price": 8990000,
+   "weight": 5,
+   "versions": [
+    {
+     "name": "GL 1.2",
+     "engineCc": 1197,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "GLS 1.2 AT",
+     "engineCc": 1197,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.1
+    }
+   ],
+   "sets": [
+    {
+     "id": "hyundai-grand-i10-4",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/hyundai-grand-i10/4-1.webp",
+       "width": 1600,
+       "height": 831,
+       "credit": {
+        "title": "Silver Hyundai Grand i10, front view.jpg",
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Silver_Hyundai_Grand_i10,_front_view.jpg"
+       }
+      },
+      {
+       "file": "photos/hyundai-grand-i10/4-2.webp",
+       "width": 1600,
+       "height": 856,
+       "credit": {
+        "title": "Silver Hyundai Grand i10, rear view.jpg",
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Silver_Hyundai_Grand_i10,_rear_view.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "hyundai",
+   "model": "creta",
+   "brandName": "Hyundai",
+   "modelName": "Creta",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2017,
+    2024
+   ],
+   "price": 15990000,
+   "weight": 5,
+   "versions": [
+    {
+     "name": "GL 1.6",
+     "engineCc": 1591,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "GLS 1.6 AT",
+     "engineCc": 1591,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.15
+    }
+   ],
+   "sets": [
+    {
+     "id": "hyundai-creta-1",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/hyundai-creta/1-1.webp",
+       "width": 1600,
+       "height": 900,
+       "credit": {
+        "title": "2021 Hyundai Creta SX(O) CRDi (India) front view.jpg",
+        "author": "Dairokkan9",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Creta_SX(O)_CRDi_(India)_front_view.jpg"
+       }
+      },
+      {
+       "file": "photos/hyundai-creta/1-2.webp",
+       "width": 1600,
+       "height": 900,
+       "credit": {
+        "title": "2021 Hyundai Creta SX(O) CRDi (India) rear view.jpg",
+        "author": "Dairokkan9",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Creta_SX(O)_CRDi_(India)_rear_view.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hyundai-creta-4",
+     "color": "Azul oscuro",
+     "photos": [
+      {
+       "file": "photos/hyundai-creta/4-2.webp",
+       "width": 1600,
+       "height": 1067,
+       "credit": {
+        "title": "Hyundai Creta SU2 PE 1.5 Premium Slate Blue Pearl 01.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Creta_SU2_PE_1.5_Premium_Slate_Blue_Pearl_01.jpg"
+       }
+      },
+      {
+       "file": "photos/hyundai-creta/4-3.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Hyundai Creta SU2 PE 1.5 Premium Slate Blue Pearl 02.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Creta_SU2_PE_1.5_Premium_Slate_Blue_Pearl_02.jpg"
+       }
+      },
+      {
+       "file": "photos/hyundai-creta/4-4.webp",
+       "width": 1600,
+       "height": 1067,
+       "credit": {
+        "title": "Hyundai Creta SU2 PE 1.5 Premium Slate Blue Pearl 03.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Creta_SU2_PE_1.5_Premium_Slate_Blue_Pearl_03.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "hyundai",
+   "model": "tucson",
+   "brandName": "Hyundai",
+   "modelName": "Tucson",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2016,
+    2025
+   ],
+   "price": 26490000,
+   "weight": 6,
+   "versions": [
+    {
+     "name": "GL 2.0",
+     "engineCc": 1999,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "GLS 2.0 AT",
+     "engineCc": 1999,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.1
+    },
+    {
+     "name": "Limited 2.0 CRDi AT AWD",
+     "engineCc": 1995,
+     "fuel": "diesel",
+     "transmission": "automatica",
+     "drivetrain": "awd",
+     "factor": 1.3
+    }
+   ],
+   "sets": [
+    {
+     "id": "hyundai-tucson-1",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/hyundai-tucson/1-1.webp",
+       "width": 1600,
+       "height": 895,
+       "credit": {
+        "title": "Hyundai Tucson (NX4, SWB) PHEV 1X7A1858.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_(NX4,_SWB)_PHEV_1X7A1858.jpg"
+       }
+      },
+      {
+       "file": "photos/hyundai-tucson/1-2.webp",
+       "width": 1600,
+       "height": 863,
+       "credit": {
+        "title": "Hyundai Tucson (NX4, SWB) PHEV 1X7A1859.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_(NX4,_SWB)_PHEV_1X7A1859.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hyundai-tucson-2",
+     "color": "Gris oscuro",
+     "photos": [
+      {
+       "file": "photos/hyundai-tucson/2-1.webp",
+       "width": 1600,
+       "height": 1075,
+       "credit": {
+        "title": "HYUNDAI TUCSON (NX4) China (3).jpg",
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:HYUNDAI_TUCSON_(NX4)_China_(3).jpg"
+       }
+      },
+      {
+       "file": "photos/hyundai-tucson/2-2.webp",
+       "width": 1600,
+       "height": 1017,
+       "credit": {
+        "title": "HYUNDAI TUCSON (NX4) China (4).jpg",
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:HYUNDAI_TUCSON_(NX4)_China_(4).jpg"
+       }
+      },
+      {
+       "file": "photos/hyundai-tucson/2-3.webp",
+       "width": 1600,
+       "height": 1003,
+       "credit": {
+        "title": "HYUNDAI TUCSON (NX4) China (5).jpg",
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:HYUNDAI_TUCSON_(NX4)_China_(5).jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "kia",
+   "model": "morning",
+   "brandName": "Kia",
+   "modelName": "Morning",
+   "body": "hatchback",
+   "doors": 5,
+   "years": [
+    2017,
+    2024
+   ],
+   "price": 8990000,
+   "weight": 6,
+   "versions": [
+    {
+     "name": "EX 1.0",
+     "engineCc": 998,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "EX 1.2 AT",
+     "engineCc": 1248,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.12
+    },
+    {
+     "name": "GT Line 1.2",
+     "engineCc": 1248,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.2
+    }
+   ],
+   "sets": [
+    {
+     "id": "kia-morning-1",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/kia-morning/1-1.webp",
+       "width": 1600,
+       "height": 883,
+       "credit": {
+        "title": "2017 Kia Picanto GT-Line S 1.2 Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Kia_Picanto_GT-Line_S_1.2_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/kia-morning/1-2.webp",
+       "width": 1600,
+       "height": 902,
+       "credit": {
+        "title": "2017 Kia Picanto GT-Line S 1.2 Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Kia_Picanto_GT-Line_S_1.2_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kia-morning-2",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/kia-morning/2-1.webp",
+       "width": 1600,
+       "height": 988,
+       "credit": {
+        "title": "2017 Kia Picanto 1 1.0 Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Kia_Picanto_1_1.0_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/kia-morning/2-2.webp",
+       "width": 1600,
+       "height": 1062,
+       "credit": {
+        "title": "2017 Kia Picanto 1 1.0 Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Kia_Picanto_1_1.0_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kia-morning-3",
+     "color": "Celeste",
+     "photos": [
+      {
+       "file": "photos/kia-morning/3-1.webp",
+       "width": 1600,
+       "height": 948,
+       "credit": {
+        "title": "2018 Kia Picanto 3 Automatic 1.2 Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Kia_Picanto_3_Automatic_1.2_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/kia-morning/3-2.webp",
+       "width": 1600,
+       "height": 948,
+       "credit": {
+        "title": "2018 Kia Picanto 3 Automatic 1.2 Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Kia_Picanto_3_Automatic_1.2_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kia-morning-4",
+     "color": "Gris oscuro",
+     "photos": [
+      {
+       "file": "photos/kia-morning/4-1.webp",
+       "width": 1600,
+       "height": 1227,
+       "credit": {
+        "title": "2018 Kia Picanto X-Line Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Kia_Picanto_X-Line_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/kia-morning/4-2.webp",
+       "width": 1600,
+       "height": 1161,
+       "credit": {
+        "title": "2018 Kia Picanto X-Line Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Kia_Picanto_X-Line_Rear.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "kia",
+   "model": "rio",
+   "brandName": "Kia",
+   "modelName": "Rio",
+   "body": "hatchback",
+   "doors": 5,
+   "years": [
+    2017,
+    2023
+   ],
+   "price": 11990000,
+   "weight": 5,
+   "versions": [
+    {
+     "name": "EX 1.4",
+     "engineCc": 1368,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "EX 1.4 AT",
+     "engineCc": 1368,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.1
+    }
+   ],
+   "sets": [
+    {
+     "id": "kia-rio-1",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/kia-rio/1-1.webp",
+       "width": 1600,
+       "height": 900,
+       "credit": {
+        "title": "2018 - Kia Rio EX - Front.jpg",
+        "author": "Areaseven",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_-_Kia_Rio_EX_-_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/kia-rio/1-2.webp",
+       "width": 1600,
+       "height": 1009,
+       "credit": {
+        "title": "2018 Kia Rio EX - Side.jpg",
+        "author": "Areaseven",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Kia_Rio_EX_-_Side.jpg"
+       }
+      },
+      {
+       "file": "photos/kia-rio/1-3.webp",
+       "width": 1600,
+       "height": 900,
+       "credit": {
+        "title": "2018 Kia Rio EX - Rear.jpg",
+        "author": "Areaseven",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Kia_Rio_EX_-_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kia-rio-3",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/kia-rio/3-1.webp",
+       "width": 1600,
+       "height": 800,
+       "credit": {
+        "title": "2017 Kia Rio 2 1.3 Front.jpg",
+        "author": "Makizox",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Kia_Rio_2_1.3_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/kia-rio/3-2.webp",
+       "width": 1600,
+       "height": 864,
+       "credit": {
+        "title": "2017 Kia Rio 2 1.3 Rear.jpg",
+        "author": "Makizox",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Kia_Rio_2_1.3_Rear.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "kia",
+   "model": "cerato",
+   "brandName": "Kia",
+   "modelName": "Cerato",
+   "body": "sedan",
+   "doors": 4,
+   "years": [
+    2019,
+    2023
+   ],
+   "price": 15990000,
+   "weight": 3,
+   "versions": [
+    {
+     "name": "EX 2.0 AT",
+     "engineCc": 1999,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "GT Line 2.0 AT",
+     "engineCc": 1999,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.15
+    }
+   ],
+   "sets": [
+    {
+     "id": "kia-cerato-1",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/kia-cerato/1-1.webp",
+       "width": 1600,
+       "height": 1018,
+       "credit": {
+        "title": "2021 Kia Cerato GT-Line Limited Edition front right.jpg",
+        "author": "Throwawayacc222",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:2021_Kia_Cerato_GT-Line_Limited_Edition_front_right.jpg"
+       }
+      },
+      {
+       "file": "photos/kia-cerato/1-2.webp",
+       "width": 1600,
+       "height": 1142,
+       "credit": {
+        "title": "2021 Kia Cerato GT-Line Limited Edition rear left.jpg",
+        "author": "Throwawayacc222",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:2021_Kia_Cerato_GT-Line_Limited_Edition_rear_left.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kia-cerato-2",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/kia-cerato/2-1.webp",
+       "width": 1600,
+       "height": 882,
+       "credit": {
+        "title": "2020 Kia Cerato S front.jpg",
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Kia_Cerato_S_front.jpg"
+       }
+      },
+      {
+       "file": "photos/kia-cerato/2-2.webp",
+       "width": 1600,
+       "height": 862,
+       "credit": {
+        "title": "2020 Kia Cerato S rear.jpg",
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Kia_Cerato_S_rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kia-cerato-3",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/kia-cerato/3-1.webp",
+       "width": 1600,
+       "height": 918,
+       "credit": {
+        "title": "2019 Kia Cerato S hatchback front.jpg",
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Kia_Cerato_S_hatchback_front.jpg"
+       }
+      },
+      {
+       "file": "photos/kia-cerato/3-2.webp",
+       "width": 1600,
+       "height": 919,
+       "credit": {
+        "title": "2019 Kia Cerato S hatchback rear.jpg",
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Kia_Cerato_S_hatchback_rear.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "kia",
+   "model": "seltos",
+   "brandName": "Kia",
+   "modelName": "Seltos",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2020,
+    2025
+   ],
+   "price": 18490000,
+   "weight": 4,
+   "versions": [
+    {
+     "name": "EX 1.6 AT",
+     "engineCc": 1591,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "GT Line 1.6 Turbo AT",
+     "engineCc": 1591,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.22
+    }
+   ],
+   "sets": [
+    {
+     "id": "kia-seltos-2",
+     "color": "Verde oscuro",
+     "photos": [
+      {
+       "file": "photos/kia-seltos/2-1.webp",
+       "width": 1600,
+       "height": 1046,
+       "credit": {
+        "title": "2022 Kia Seltos (gray, front).jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Kia_Seltos_(gray,_front).jpg"
+       }
+      },
+      {
+       "file": "photos/kia-seltos/2-2.webp",
+       "width": 1600,
+       "height": 900,
+       "credit": {
+        "title": "2022 Kia Seltos (gray, rear).jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Kia_Seltos_(gray,_rear).jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kia-seltos-4",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/kia-seltos/4-1.webp",
+       "width": 1600,
+       "height": 984,
+       "credit": {
+        "title": "Kia Seltos – Front (Two-tone).png",
+        "author": "Raszbeary",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kia_Seltos_%E2%80%93_Front_(Two-tone).png"
+       }
+      },
+      {
+       "file": "photos/kia-seltos/4-2.webp",
+       "width": 1600,
+       "height": 1001,
+       "credit": {
+        "title": "Kia Seltos – Rear (Two-tone).png",
+        "author": "Raszbeary",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kia_Seltos_%E2%80%93_Rear_(Two-tone).png"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "kia",
+   "model": "sportage",
+   "brandName": "Kia",
+   "modelName": "Sportage",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2017,
+    2025
+   ],
+   "price": 24490000,
+   "weight": 6,
+   "versions": [
+    {
+     "name": "EX 2.0",
+     "engineCc": 1999,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "EX 2.0 AT",
+     "engineCc": 1999,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.08
+    },
+    {
+     "name": "GT Line 2.0 CRDi AT AWD",
+     "engineCc": 1995,
+     "fuel": "diesel",
+     "transmission": "automatica",
+     "drivetrain": "awd",
+     "factor": 1.3
+    }
+   ],
+   "sets": [
+    {
+     "id": "kia-sportage-1",
+     "color": "Naranjo",
+     "photos": [
+      {
+       "file": "photos/kia-sportage/1-1.webp",
+       "width": 1600,
+       "height": 908,
+       "credit": {
+        "title": "2022 KIA Sportage GT-Line - 1598cc 1.6 (148PS) Petrol - Orange Fusion - 02-2025, Front.jpg",
+        "author": "Harvey Bold",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_KIA_Sportage_GT-Line_-_1598cc_1.6_(148PS)_Petrol_-_Orange_Fusion_-_02-2025,_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/kia-sportage/1-2.webp",
+       "width": 1600,
+       "height": 912,
+       "credit": {
+        "title": "2022 KIA Sportage GT-Line - 1598cc 1.6 (148PS) Petrol - Orange Fusion - 02-2025, Rear.jpg",
+        "author": "Harvey Bold",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_KIA_Sportage_GT-Line_-_1598cc_1.6_(148PS)_Petrol_-_Orange_Fusion_-_02-2025,_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kia-sportage-2",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/kia-sportage/2-1.webp",
+       "width": 1600,
+       "height": 1052,
+       "credit": {
+        "title": "2023 Kia Sportage (NQ5) in White, front left.jpg",
+        "author": "Benespit",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Kia_Sportage_(NQ5)_in_White,_front_left.jpg"
+       }
+      },
+      {
+       "file": "photos/kia-sportage/2-2.webp",
+       "width": 1600,
+       "height": 1108,
+       "credit": {
+        "title": "2023 Kia Sportage (NQ5) in White, rear right.jpg",
+        "author": "Benespit",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Kia_Sportage_(NQ5)_in_White,_rear_right.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kia-sportage-3",
+     "color": "Negro",
+     "photos": [
+      {
+       "file": "photos/kia-sportage/3-2.webp",
+       "width": 1600,
+       "height": 993,
+       "credit": {
+        "title": "Kia Sportage Plug-in-Hybrid (NQ5) 1X7A0317.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_Plug-in-Hybrid_(NQ5)_1X7A0317.jpg"
+       }
+      },
+      {
+       "file": "photos/kia-sportage/3-3.webp",
+       "width": 1600,
+       "height": 913,
+       "credit": {
+        "title": "Kia Sportage Plug-in-Hybrid (NQ5) 1X7A0318.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_Plug-in-Hybrid_(NQ5)_1X7A0318.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kia-sportage-4",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/kia-sportage/4-1.webp",
+       "width": 1600,
+       "height": 868,
+       "credit": {
+        "title": "Kia Sportage (NQ5) 1X7A0326 (edited).jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_(NQ5)_1X7A0326_(edited).jpg"
+       }
+      },
+      {
+       "file": "photos/kia-sportage/4-2.webp",
+       "width": 1600,
+       "height": 868,
+       "credit": {
+        "title": "Kia Sportage (NQ5) 1X7A0326.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_(NQ5)_1X7A0326.jpg"
+       }
+      },
+      {
+       "file": "photos/kia-sportage/4-3.webp",
+       "width": 1600,
+       "height": 908,
+       "credit": {
+        "title": "Kia Sportage (NQ5) 1X7A0328.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_(NQ5)_1X7A0328.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "nissan",
+   "model": "versa",
+   "brandName": "Nissan",
+   "modelName": "Versa",
+   "body": "sedan",
+   "doors": 4,
+   "years": [
+    2020,
+    2025
+   ],
+   "price": 13990000,
+   "weight": 6,
+   "versions": [
+    {
+     "name": "Sense 1.6",
+     "engineCc": 1598,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Advance 1.6 CVT",
+     "engineCc": 1598,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.12
+    },
+    {
+     "name": "Exclusive 1.6 CVT",
+     "engineCc": 1598,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.22
+    }
+   ],
+   "sets": [
+    {
+     "id": "nissan-versa-1",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/nissan-versa/1-1.webp",
+       "width": 1600,
+       "height": 952,
+       "credit": {
+        "title": "2020 Nissan Versa SV 1.6L, front 2.29.20.jpg",
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Nissan_Versa_SV_1.6L,_front_2.29.20.jpg"
+       }
+      },
+      {
+       "file": "photos/nissan-versa/1-2.webp",
+       "width": 1600,
+       "height": 923,
+       "credit": {
+        "title": "2020 Nissan Versa SV 1.6L, rear 2.29.20.jpg",
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Nissan_Versa_SV_1.6L,_rear_2.29.20.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "nissan-versa-2",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/nissan-versa/2-1.webp",
+       "width": 1600,
+       "height": 900,
+       "credit": {
+        "title": "2024 Nissan Versa front view.jpg",
+        "author": "Deathpallie325",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Nissan_Versa_front_view.jpg"
+       }
+      },
+      {
+       "file": "photos/nissan-versa/2-2.webp",
+       "width": 1600,
+       "height": 900,
+       "credit": {
+        "title": "2024 Nissan Versa rear view.jpg",
+        "author": "Deathpallie325",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Nissan_Versa_rear_view.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "nissan-versa-4",
+     "color": "Azul",
+     "photos": [
+      {
+       "file": "photos/nissan-versa/4-1.webp",
+       "width": 1600,
+       "height": 900,
+       "credit": {
+        "title": "2021 Nissan Versa SR (United States) front view.png",
+        "author": "Gold Pony",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2021_Nissan_Versa_SR_(United_States)_front_view.png"
+       }
+      },
+      {
+       "file": "photos/nissan-versa/4-2.webp",
+       "width": 1600,
+       "height": 960,
+       "credit": {
+        "title": "2021 Nissan Versa SR (United States) rear view.png",
+        "author": "Gold Pony",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2021_Nissan_Versa_SR_(United_States)_rear_view.png"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "nissan",
+   "model": "kicks",
+   "brandName": "Nissan",
+   "modelName": "Kicks",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2017,
+    2024
+   ],
+   "price": 15990000,
+   "weight": 6,
+   "versions": [
+    {
+     "name": "Sense 1.6",
+     "engineCc": 1598,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Advance 1.6 CVT",
+     "engineCc": 1598,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.12
+    }
+   ],
+   "sets": [
+    {
+     "id": "nissan-kicks-1",
+     "color": "Naranjo",
+     "photos": [
+      {
+       "file": "photos/nissan-kicks/1-1.webp",
+       "width": 1600,
+       "height": 1080,
+       "credit": {
+        "title": "2020 Nissan Kicks SR, front right, 09-09-2023.jpg",
+        "author": "MercurySable99",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Nissan_Kicks_SR,_front_right,_09-09-2023.jpg"
+       }
+      },
+      {
+       "file": "photos/nissan-kicks/1-2.webp",
+       "width": 1600,
+       "height": 914,
+       "credit": {
+        "title": "2020 Nissan Kicks SR, front right.jpg",
+        "author": "MercurySable99",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Nissan_Kicks_SR,_front_right.jpg"
+       }
+      },
+      {
+       "file": "photos/nissan-kicks/1-3.webp",
+       "width": 1600,
+       "height": 1059,
+       "credit": {
+        "title": "2020 Nissan Kicks SR, rear right, 09-09-2023.jpg",
+        "author": "MercurySable99",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Nissan_Kicks_SR,_rear_right,_09-09-2023.jpg"
+       }
+      },
+      {
+       "file": "photos/nissan-kicks/1-4.webp",
+       "width": 1600,
+       "height": 866,
+       "credit": {
+        "title": "2020 Nissan Kicks SR, rear right.jpg",
+        "author": "MercurySable99",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Nissan_Kicks_SR,_rear_right.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "nissan-kicks-3",
+     "color": "Azul",
+     "photos": [
+      {
+       "file": "photos/nissan-kicks/3-1.webp",
+       "width": 1600,
+       "height": 960,
+       "credit": {
+        "title": "2021 Nissan Kicks (Colombia) front view 01.png",
+        "author": "Autosdeprimera",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2021_Nissan_Kicks_(Colombia)_front_view_01.png"
+       }
+      },
+      {
+       "file": "photos/nissan-kicks/3-2.webp",
+       "width": 1600,
+       "height": 1011,
+       "credit": {
+        "title": "2021 Nissan Kicks (Colombia) front view 02.png",
+        "author": "Autosdeprimera",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2021_Nissan_Kicks_(Colombia)_front_view_02.png"
+       }
+      },
+      {
+       "file": "photos/nissan-kicks/3-3.webp",
+       "width": 1600,
+       "height": 1010,
+       "credit": {
+        "title": "2021 Nissan Kicks (Colombia) rear view 01.png",
+        "author": "Autosdeprimera",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2021_Nissan_Kicks_(Colombia)_rear_view_01.png"
+       }
+      },
+      {
+       "file": "photos/nissan-kicks/3-4.webp",
+       "width": 1600,
+       "height": 1067,
+       "credit": {
+        "title": "2021 Nissan Kicks (Colombia) rear view 02.png",
+        "author": "Autosdeprimera",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2021_Nissan_Kicks_(Colombia)_rear_view_02.png"
+       }
+      }
+     ]
+    },
+    {
+     "id": "nissan-kicks-4",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/nissan-kicks/4-1.webp",
+       "width": 1600,
+       "height": 874,
+       "credit": {
+        "title": "2018 Nissan Kicks SV front 3.30.19.jpg",
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Kicks_SV_front_3.30.19.jpg"
+       }
+      },
+      {
+       "file": "photos/nissan-kicks/4-2.webp",
+       "width": 1600,
+       "height": 969,
+       "credit": {
+        "title": "2018 Nissan Kicks SV rear 3.30.19.jpg",
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Kicks_SV_rear_3.30.19.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "nissan",
+   "model": "qashqai",
+   "brandName": "Nissan",
+   "modelName": "Qashqai",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2017,
+    2021
+   ],
+   "price": 20990000,
+   "weight": 4,
+   "versions": [
+    {
+     "name": "Sense 2.0 CVT",
+     "engineCc": 1997,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Advance 2.0 CVT",
+     "engineCc": 1997,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.1
+    }
+   ],
+   "sets": [
+    {
+     "id": "nissan-qashqai-1",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/nissan-qashqai/1-1.webp",
+       "width": 1600,
+       "height": 920,
+       "credit": {
+        "title": "2019 Nissan Qashqai Acenta Premium DIG-T - 1332cc 1.3 (140PS) Petrol - Grey - 05-2024, Front.jpg",
+        "author": "Harvey Bold",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Nissan_Qashqai_Acenta_Premium_DIG-T_-_1332cc_1.3_(140PS)_Petrol_-_Grey_-_05-2024,_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/nissan-qashqai/1-2.webp",
+       "width": 1600,
+       "height": 919,
+       "credit": {
+        "title": "2019 Nissan Qashqai Acenta Premium DIG-T - 1332cc 1.3 (140PS) Petrol - Grey - 05-2024, Rear.jpg",
+        "author": "Harvey Bold",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Nissan_Qashqai_Acenta_Premium_DIG-T_-_1332cc_1.3_(140PS)_Petrol_-_Grey_-_05-2024,_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "nissan-qashqai-2",
+     "color": "Celeste",
+     "photos": [
+      {
+       "file": "photos/nissan-qashqai/2-1.webp",
+       "width": 1600,
+       "height": 1181,
+       "credit": {
+        "title": "Nissan qashqai facelift 2.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nissan_qashqai_facelift_2.jpg"
+       }
+      },
+      {
+       "file": "photos/nissan-qashqai/2-2.webp",
+       "width": 1600,
+       "height": 1078,
+       "credit": {
+        "title": "Nissan qashqai facelift back.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nissan_qashqai_facelift_back.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "nissan",
+   "model": "x-trail",
+   "brandName": "Nissan",
+   "modelName": "X-Trail",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2015,
+    2022
+   ],
+   "price": 25990000,
+   "weight": 4,
+   "versions": [
+    {
+     "name": "Sense 2.5 CVT",
+     "engineCc": 2488,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Exclusive 2.5 CVT 4x4",
+     "engineCc": 2488,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x4",
+     "factor": 1.2
+    }
+   ],
+   "sets": [
+    {
+     "id": "nissan-x-trail-4",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/nissan-x-trail/4-1.webp",
+       "width": 1600,
+       "height": 1036,
+       "credit": {
+        "title": "Nissan X-Trail e-Power DSC 7092.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nissan_X-Trail_e-Power_DSC_7092.jpg"
+       }
+      },
+      {
+       "file": "photos/nissan-x-trail/4-2.webp",
+       "width": 1600,
+       "height": 970,
+       "credit": {
+        "title": "Nissan X-Trail e-Power DSC 7095.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nissan_X-Trail_e-Power_DSC_7095.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "nissan",
+   "model": "navara",
+   "brandName": "Nissan",
+   "modelName": "Navara",
+   "body": "camioneta",
+   "doors": 4,
+   "years": [
+    2016,
+    2025
+   ],
+   "price": 25990000,
+   "weight": 6,
+   "versions": [
+    {
+     "name": "SE 2.3 4x2",
+     "engineCc": 2298,
+     "fuel": "diesel",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "LE 2.3 4x4",
+     "engineCc": 2298,
+     "fuel": "diesel",
+     "transmission": "manual",
+     "drivetrain": "4x4",
+     "factor": 1.15
+    },
+    {
+     "name": "LE 2.3 AT 4x4",
+     "engineCc": 2298,
+     "fuel": "diesel",
+     "transmission": "automatica",
+     "drivetrain": "4x4",
+     "factor": 1.25
+    }
+   ],
+   "sets": [
+    {
+     "id": "nissan-navara-2",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/nissan-navara/2-1.webp",
+       "width": 1600,
+       "height": 900,
+       "credit": {
+        "title": "2015 Nissan NP300 Navara (D23) RX 4-door utility (18000986296).jpg",
+        "author": "TuRbO_J from Adelaide, Australia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2015_Nissan_NP300_Navara_(D23)_RX_4-door_utility_(18000986296).jpg"
+       }
+      },
+      {
+       "file": "photos/nissan-navara/2-2.webp",
+       "width": 1600,
+       "height": 900,
+       "credit": {
+        "title": "2015 Nissan NP300 Navara (D23) RX 4-door utility (18027432375).jpg",
+        "author": "TuRbO_J from Adelaide, Australia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2015_Nissan_NP300_Navara_(D23)_RX_4-door_utility_(18027432375).jpg"
+       }
+      },
+      {
+       "file": "photos/nissan-navara/2-3.webp",
+       "width": 1600,
+       "height": 900,
+       "credit": {
+        "title": "2015 Nissan NP300 Navara (D23) ST 4-door utility (17839676200).jpg",
+        "author": "TuRbO_J from Adelaide, Australia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2015_Nissan_NP300_Navara_(D23)_ST_4-door_utility_(17839676200).jpg"
+       }
+      },
+      {
+       "file": "photos/nissan-navara/2-4.webp",
+       "width": 1600,
+       "height": 843,
+       "credit": {
+        "title": "2015 Nissan NP300 Navara (D23) ST 4-door utility (17841084089).jpg",
+        "author": "TuRbO_J from Adelaide, Australia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2015_Nissan_NP300_Navara_(D23)_ST_4-door_utility_(17841084089).jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "mazda",
+   "model": "mazda-2",
+   "brandName": "Mazda",
+   "modelName": "Mazda 2",
+   "body": "hatchback",
+   "doors": 5,
+   "years": [
+    2015,
+    2023
+   ],
+   "price": 11990000,
+   "weight": 4,
+   "versions": [
+    {
+     "name": "V 1.5",
+     "engineCc": 1496,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "GT 1.5 AT",
+     "engineCc": 1496,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.15
+    }
+   ],
+   "sets": [
+    {
+     "id": "mazda-mazda-2-1",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/mazda-mazda-2/1-1.webp",
+       "width": 1600,
+       "height": 1166,
+       "credit": {
+        "title": "06-2024 Mazda2 E-Skyactiv-G.jpg",
+        "author": "Wikisympathisant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:06-2024_Mazda2_E-Skyactiv-G.jpg"
+       }
+      },
+      {
+       "file": "photos/mazda-mazda-2/1-2.webp",
+       "width": 1600,
+       "height": 1089,
+       "credit": {
+        "title": "06-2024 Mazda2 E-Skyactiv-G rear.jpg",
+        "author": "Wikisympathisant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:06-2024_Mazda2_E-Skyactiv-G_rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mazda-mazda-2-2",
+     "color": "Gris oscuro",
+     "photos": [
+      {
+       "file": "photos/mazda-mazda-2/2-1.webp",
+       "width": 1600,
+       "height": 1140,
+       "credit": {
+        "title": "Mazda2 DJ FL1 1.5 Elite Hatchback Polymetal Gray 01.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mazda2_DJ_FL1_1.5_Elite_Hatchback_Polymetal_Gray_01.jpg"
+       }
+      },
+      {
+       "file": "photos/mazda-mazda-2/2-2.webp",
+       "width": 1600,
+       "height": 1140,
+       "credit": {
+        "title": "Mazda2 DJ FL1 1.5 Elite Hatchback Polymetal Gray 02.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mazda2_DJ_FL1_1.5_Elite_Hatchback_Polymetal_Gray_02.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mazda-mazda-2-3",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/mazda-mazda-2/3-1.webp",
+       "width": 1600,
+       "height": 1067,
+       "credit": {
+        "title": "Mazda2 DJ FL2 1.5 Sport Hatchback Soul Red Crystal 01.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mazda2_DJ_FL2_1.5_Sport_Hatchback_Soul_Red_Crystal_01.jpg"
+       }
+      },
+      {
+       "file": "photos/mazda-mazda-2/3-2.webp",
+       "width": 1600,
+       "height": 1067,
+       "credit": {
+        "title": "Mazda2 DJ FL2 1.5 Sport Hatchback Soul Red Crystal 02.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mazda2_DJ_FL2_1.5_Sport_Hatchback_Soul_Red_Crystal_02.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "mazda",
+   "model": "mazda-3",
+   "brandName": "Mazda",
+   "modelName": "Mazda 3",
+   "body": "sedan",
+   "doors": 4,
+   "years": [
+    2019,
+    2025
+   ],
+   "price": 19990000,
+   "weight": 5,
+   "versions": [
+    {
+     "name": "V 2.0",
+     "engineCc": 1998,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "V 2.0 AT",
+     "engineCc": 1998,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.08
+    },
+    {
+     "name": "GT 2.5 AT",
+     "engineCc": 2488,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.25
+    }
+   ],
+   "sets": [
+    {
+     "id": "mazda-mazda-3-4",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/mazda-mazda-3/4-1.webp",
+       "width": 1600,
+       "height": 909,
+       "credit": {
+        "title": "2019 Mazda3, Front Right, 10-07-2020.jpg",
+        "author": "SsmIntrigue",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Mazda3,_Front_Right,_10-07-2020.jpg"
+       }
+      },
+      {
+       "file": "photos/mazda-mazda-3/4-2.webp",
+       "width": 1600,
+       "height": 851,
+       "credit": {
+        "title": "2019 Mazda3, Rear Right, 10-07-2020.jpg",
+        "author": "SsmIntrigue",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Mazda3,_Rear_Right,_10-07-2020.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "mazda",
+   "model": "cx-30",
+   "brandName": "Mazda",
+   "modelName": "CX-30",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2020,
+    2025
+   ],
+   "price": 22990000,
+   "weight": 4,
+   "versions": [
+    {
+     "name": "V 2.0 AT",
+     "engineCc": 1998,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "GT 2.5 AT AWD",
+     "engineCc": 2488,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "awd",
+     "factor": 1.22
+    }
+   ],
+   "sets": [
+    {
+     "id": "mazda-cx-30-3",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/mazda-cx-30/3-1.webp",
+       "width": 1600,
+       "height": 925,
+       "credit": {
+        "title": "Mazda CX-30 Touring, 2020 front (cropped).jpg",
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mazda_CX-30_Touring,_2020_front_(cropped).jpg"
+       }
+      },
+      {
+       "file": "photos/mazda-cx-30/3-2.webp",
+       "width": 1600,
+       "height": 918,
+       "credit": {
+        "title": "Mazda CX-30 Touring, 2020 front.jpg",
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mazda_CX-30_Touring,_2020_front.jpg"
+       }
+      },
+      {
+       "file": "photos/mazda-cx-30/3-3.webp",
+       "width": 1600,
+       "height": 907,
+       "credit": {
+        "title": "Mazda CX-30 Touring, 2020 rear.jpg",
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mazda_CX-30_Touring,_2020_rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mazda-cx-30-4",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/mazda-cx-30/4-1.webp",
+       "width": 1600,
+       "height": 1004,
+       "credit": {
+        "title": "2020 Mazda CX-30 Preferred AWD, front left.jpg",
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Mazda_CX-30_Preferred_AWD,_front_left.jpg"
+       }
+      },
+      {
+       "file": "photos/mazda-cx-30/4-2.webp",
+       "width": 1600,
+       "height": 857,
+       "credit": {
+        "title": "2020 Mazda CX-30 Preferred AWD, rear left (2).jpg",
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Mazda_CX-30_Preferred_AWD,_rear_left_(2).jpg"
+       }
+      },
+      {
+       "file": "photos/mazda-cx-30/4-3.webp",
+       "width": 1600,
+       "height": 981,
+       "credit": {
+        "title": "2020 Mazda CX-30 Preferred AWD, rear left.jpg",
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Mazda_CX-30_Preferred_AWD,_rear_left.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "mazda",
+   "model": "cx-5",
+   "brandName": "Mazda",
+   "modelName": "CX-5",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2017,
+    2025
+   ],
+   "price": 26990000,
+   "weight": 6,
+   "versions": [
+    {
+     "name": "V 2.0",
+     "engineCc": 1998,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "V 2.0 AT",
+     "engineCc": 1998,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.08
+    },
+    {
+     "name": "GT 2.5 AT AWD",
+     "engineCc": 2488,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "awd",
+     "factor": 1.28
+    }
+   ],
+   "sets": [
+    {
+     "id": "mazda-cx-5-1",
+     "color": "Gris oscuro",
+     "photos": [
+      {
+       "file": "photos/mazda-cx-5/1-1.webp",
+       "width": 1600,
+       "height": 1064,
+       "credit": {
+        "title": "2022 Mazda CX-5 2.0 front.jpg",
+        "author": "ShangTW",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Mazda_CX-5_2.0_front.jpg"
+       }
+      },
+      {
+       "file": "photos/mazda-cx-5/1-2.webp",
+       "width": 1600,
+       "height": 1064,
+       "credit": {
+        "title": "2022 Mazda CX-5 2.0 back.jpg",
+        "author": "ShangTW",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Mazda_CX-5_2.0_back.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mazda-cx-5-2",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/mazda-cx-5/2-1.webp",
+       "width": 1600,
+       "height": 1142,
+       "credit": {
+        "title": "2025 Mazda CX-5 2.5 Skyactiv AWD Turbo in Machine Gray, front left.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_Mazda_CX-5_2.5_Skyactiv_AWD_Turbo_in_Machine_Gray,_front_left.jpg"
+       }
+      },
+      {
+       "file": "photos/mazda-cx-5/2-2.webp",
+       "width": 1600,
+       "height": 1142,
+       "credit": {
+        "title": "2025 Mazda CX-5 2.5 AWD Turbo in Machine Gray, rear right.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_Mazda_CX-5_2.5_AWD_Turbo_in_Machine_Gray,_rear_right.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mazda-cx-5-3",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/mazda-cx-5/3-1.webp",
+       "width": 1600,
+       "height": 1032,
+       "credit": {
+        "title": "2017 Mazda CX-5 CDTi 2.2 Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Mazda_CX-5_CDTi_2.2_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/mazda-cx-5/3-2.webp",
+       "width": 1600,
+       "height": 1094,
+       "credit": {
+        "title": "2017 Mazda CX-5 CDTi 2.2 Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Mazda_CX-5_CDTi_2.2_Rear.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "mazda",
+   "model": "bt-50",
+   "brandName": "Mazda",
+   "modelName": "BT-50",
+   "body": "camioneta",
+   "doors": 4,
+   "years": [
+    2016,
+    2021
+   ],
+   "price": 23990000,
+   "weight": 3,
+   "versions": [
+    {
+     "name": "SDX 2.2 4x2",
+     "engineCc": 2198,
+     "fuel": "diesel",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "SDX 3.2 4x4",
+     "engineCc": 3198,
+     "fuel": "diesel",
+     "transmission": "manual",
+     "drivetrain": "4x4",
+     "factor": 1.2
+    }
+   ],
+   "sets": [
+    {
+     "id": "mazda-bt-50-1",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/mazda-bt-50/1-1.webp",
+       "width": 1600,
+       "height": 800,
+       "credit": {
+        "title": "2022 Mazda BT-50 3.0d Turbo 4x4 (Chile) front view.jpg",
+        "author": "RL GNZLZ",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Mazda_BT-50_3.0d_Turbo_4x4_(Chile)_front_view.jpg"
+       }
+      },
+      {
+       "file": "photos/mazda-bt-50/1-2.webp",
+       "width": 1600,
+       "height": 872,
+       "credit": {
+        "title": "2022 Mazda BT-50 3.0d Turbo 4x4.jpg",
+        "author": "RL GNZLZ",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Mazda_BT-50_3.0d_Turbo_4x4.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mazda-bt-50-4",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/mazda-bt-50/4-1.webp",
+       "width": 1600,
+       "height": 938,
+       "credit": {
+        "title": "Mazda BT-50 SDX Hi Rider 2016 (25564408916) (2).jpg",
+        "author": "RL GNZLZ from Chile",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mazda_BT-50_SDX_Hi_Rider_2016_(25564408916)_(2).jpg"
+       }
+      },
+      {
+       "file": "photos/mazda-bt-50/4-2.webp",
+       "width": 1600,
+       "height": 1067,
+       "credit": {
+        "title": "Mazda BT-50 SDX Hi Rider 2016 (25564408916).jpg",
+        "author": "RL GNZLZ from Chile",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mazda_BT-50_SDX_Hi_Rider_2016_(25564408916).jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "mitsubishi",
+   "model": "l200",
+   "brandName": "Mitsubishi",
+   "modelName": "L200",
+   "body": "camioneta",
+   "doors": 4,
+   "years": [
+    2016,
+    2024
+   ],
+   "price": 24990000,
+   "weight": 6,
+   "versions": [
+    {
+     "name": "Work 2.4 4x2",
+     "engineCc": 2442,
+     "fuel": "diesel",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Katana 2.4 4x4",
+     "engineCc": 2442,
+     "fuel": "diesel",
+     "transmission": "manual",
+     "drivetrain": "4x4",
+     "factor": 1.15
+    },
+    {
+     "name": "Dakar 2.4 AT 4x4",
+     "engineCc": 2442,
+     "fuel": "diesel",
+     "transmission": "automatica",
+     "drivetrain": "4x4",
+     "factor": 1.3
+    }
+   ],
+   "sets": [
+    {
+     "id": "mitsubishi-l200-2",
+     "color": "Gris oscuro",
+     "photos": [
+      {
+       "file": "photos/mitsubishi-l200/2-1.webp",
+       "width": 1600,
+       "height": 968,
+       "credit": {
+        "title": "Mitsubishi L200 (2019) DSC 9302.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_L200_(2019)_DSC_9302.jpg"
+       }
+      },
+      {
+       "file": "photos/mitsubishi-l200/2-2.webp",
+       "width": 1600,
+       "height": 932,
+       "credit": {
+        "title": "Mitsubishi L200 (2019) DSC 9304.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_L200_(2019)_DSC_9304.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mitsubishi-l200-4",
+     "color": "Café",
+     "photos": [
+      {
+       "file": "photos/mitsubishi-l200/4-1.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Mitsubishi L200 2015 01.jpg",
+        "author": "LSDSL",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_L200_2015_01.jpg"
+       }
+      },
+      {
+       "file": "photos/mitsubishi-l200/4-2.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Mitsubishi L200 2015 02.jpg",
+        "author": "LSDSL",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_L200_2015_02.jpg"
+       }
+      },
+      {
+       "file": "photos/mitsubishi-l200/4-3.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Mitsubishi L200 2015 03.jpg",
+        "author": "LSDSL",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_L200_2015_03.jpg"
+       }
+      },
+      {
+       "file": "photos/mitsubishi-l200/4-4.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Mitsubishi L200 2015 04.jpg",
+        "author": "LSDSL",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_L200_2015_04.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "mitsubishi",
+   "model": "outlander",
+   "brandName": "Mitsubishi",
+   "modelName": "Outlander",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2016,
+    2021
+   ],
+   "price": 24990000,
+   "weight": 3,
+   "versions": [
+    {
+     "name": "2.4 CVT 4x2",
+     "engineCc": 2360,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "2.4 CVT AWD",
+     "engineCc": 2360,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "awd",
+     "factor": 1.15
+    }
+   ],
+   "sets": [
+    {
+     "id": "mitsubishi-outlander-1",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/mitsubishi-outlander/1-1.webp",
+       "width": 1600,
+       "height": 851,
+       "credit": {
+        "title": "2020 Mitsubishi Outlander ES AWD front 01.jpg",
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Mitsubishi_Outlander_ES_AWD_front_01.jpg"
+       }
+      },
+      {
+       "file": "photos/mitsubishi-outlander/1-2.webp",
+       "width": 1600,
+       "height": 824,
+       "credit": {
+        "title": "2020 Mitsubishi Outlander ES AWD rear.jpg",
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Mitsubishi_Outlander_ES_AWD_rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mitsubishi-outlander-4",
+     "color": "Negro",
+     "photos": [
+      {
+       "file": "photos/mitsubishi-outlander/4-1.webp",
+       "width": 1600,
+       "height": 983,
+       "credit": {
+        "title": "Mitsubishi Outlander GF facelift II Shishi 01 2022-05-28.jpg",
+        "author": "JamesYoung8167",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Outlander_GF_facelift_II_Shishi_01_2022-05-28.jpg"
+       }
+      },
+      {
+       "file": "photos/mitsubishi-outlander/4-2.webp",
+       "width": 1600,
+       "height": 1083,
+       "credit": {
+        "title": "Mitsubishi Outlander GF facelift II Shishi 02 2022-05-28.jpg",
+        "author": "JamesYoung8167",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Outlander_GF_facelift_II_Shishi_02_2022-05-28.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "peugeot",
+   "model": "208",
+   "brandName": "Peugeot",
+   "modelName": "208",
+   "body": "hatchback",
+   "doors": 5,
+   "years": [
+    2020,
+    2025
+   ],
+   "price": 14990000,
+   "weight": 5,
+   "versions": [
+    {
+     "name": "Active 1.2",
+     "engineCc": 1199,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Allure 1.2 AT",
+     "engineCc": 1199,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.15
+    },
+    {
+     "name": "GT 1.2 Turbo AT",
+     "engineCc": 1199,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.3
+    }
+   ],
+   "sets": [
+    {
+     "id": "peugeot-208-2",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/peugeot-208/2-1.webp",
+       "width": 1600,
+       "height": 1106,
+       "credit": {
+        "title": "2019 Peugeot 208 GT Line PureTech Automatic 1.2 Front (1).jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Peugeot_208_GT_Line_PureTech_Automatic_1.2_Front_(1).jpg"
+       }
+      },
+      {
+       "file": "photos/peugeot-208/2-2.webp",
+       "width": 1600,
+       "height": 1102,
+       "credit": {
+        "title": "2019 Peugeot 208 GT Line PureTech Automatic 1.2 Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Peugeot_208_GT_Line_PureTech_Automatic_1.2_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/peugeot-208/2-3.webp",
+       "width": 1600,
+       "height": 1175,
+       "credit": {
+        "title": "2019 Peugeot 208 GT Line PureTech Automatic 1.2 Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Peugeot_208_GT_Line_PureTech_Automatic_1.2_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "peugeot-208-3",
+     "color": "Azul",
+     "photos": [
+      {
+       "file": "photos/peugeot-208/3-1.webp",
+       "width": 1600,
+       "height": 852,
+       "credit": {
+        "title": "2020 Peugeot 208 GT Line PureTech 1.2 Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Peugeot_208_GT_Line_PureTech_1.2_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/peugeot-208/3-2.webp",
+       "width": 1600,
+       "height": 1062,
+       "credit": {
+        "title": "2020 Peugeot 208 GT Line PureTech 1.2 Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Peugeot_208_GT_Line_PureTech_1.2_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "peugeot-208-4",
+     "color": "Azul",
+     "photos": [
+      {
+       "file": "photos/peugeot-208/4-1.webp",
+       "width": 1600,
+       "height": 911,
+       "credit": {
+        "title": "2020 Peugeot e-208 GT Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Peugeot_e-208_GT_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/peugeot-208/4-2.webp",
+       "width": 1600,
+       "height": 988,
+       "credit": {
+        "title": "2020 Peugeot e-208 GT Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Peugeot_e-208_GT_Rear.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "peugeot",
+   "model": "2008",
+   "brandName": "Peugeot",
+   "modelName": "2008",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2020,
+    2025
+   ],
+   "price": 19990000,
+   "weight": 4,
+   "versions": [
+    {
+     "name": "Active 1.2 Turbo",
+     "engineCc": 1199,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Allure 1.2 Turbo AT",
+     "engineCc": 1199,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.12
+    },
+    {
+     "name": "GT 1.2 Turbo AT",
+     "engineCc": 1199,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.25
+    }
+   ],
+   "sets": [
+    {
+     "id": "peugeot-2008-1",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/peugeot-2008/1-1.webp",
+       "width": 1600,
+       "height": 1072,
+       "credit": {
+        "title": "2019 Peugeot 2008 Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Peugeot_2008_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/peugeot-2008/1-2.webp",
+       "width": 1600,
+       "height": 1168,
+       "credit": {
+        "title": "2019 Peugeot 2008 Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Peugeot_2008_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "peugeot-2008-2",
+     "color": "Naranjo",
+     "photos": [
+      {
+       "file": "photos/peugeot-2008/2-1.webp",
+       "width": 1600,
+       "height": 900,
+       "credit": {
+        "title": "2020 Peugeot 2008 1.2 PureTech GT Front.jpg",
+        "author": "Mocarey15",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Peugeot_2008_1.2_PureTech_GT_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/peugeot-2008/2-2.webp",
+       "width": 1600,
+       "height": 900,
+       "credit": {
+        "title": "2020 Peugeot 2008 1.2 PureTech GT Rear.jpg",
+        "author": "Mocarey15",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Peugeot_2008_1.2_PureTech_GT_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "peugeot-2008-3",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/peugeot-2008/3-1.webp",
+       "width": 1600,
+       "height": 894,
+       "credit": {
+        "title": "2020 Peugeot 2008 Allure Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Peugeot_2008_Allure_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/peugeot-2008/3-2.webp",
+       "width": 1600,
+       "height": 1023,
+       "credit": {
+        "title": "2020 Peugeot 2008 Allure Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Peugeot_2008_Allure_Rear.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "peugeot",
+   "model": "3008",
+   "brandName": "Peugeot",
+   "modelName": "3008",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2017,
+    2024
+   ],
+   "price": 26990000,
+   "weight": 4,
+   "versions": [
+    {
+     "name": "Allure 1.6 Turbo AT",
+     "engineCc": 1598,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "GT Line 1.6 Turbo AT",
+     "engineCc": 1598,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.12
+    },
+    {
+     "name": "GT 2.0 BlueHDi AT",
+     "engineCc": 1997,
+     "fuel": "diesel",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.22
+    }
+   ],
+   "sets": [
+    {
+     "id": "peugeot-3008-1",
+     "color": "Negro",
+     "photos": [
+      {
+       "file": "photos/peugeot-3008/1-1.webp",
+       "width": 1600,
+       "height": 1205,
+       "credit": {
+        "title": "2016 Peugeot 3008 (P84E) looking from front.jpg",
+        "author": "VulcanSphere",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Peugeot_3008_(P84E)_looking_from_front.jpg"
+       }
+      },
+      {
+       "file": "photos/peugeot-3008/1-2.webp",
+       "width": 1600,
+       "height": 1205,
+       "credit": {
+        "title": "2016 Peugeot 3008 (P84E) looking from back.jpg",
+        "author": "VulcanSphere",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Peugeot_3008_(P84E)_looking_from_back.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "peugeot-3008-2",
+     "color": "Azul",
+     "photos": [
+      {
+       "file": "photos/peugeot-3008/2-1.webp",
+       "width": 1600,
+       "height": 1189,
+       "credit": {
+        "title": "Peugeot 3008 GT Line (3BA-P845G06) front.jpg",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Peugeot_3008_GT_Line_(3BA-P845G06)_front.jpg"
+       }
+      },
+      {
+       "file": "photos/peugeot-3008/2-2.webp",
+       "width": 1600,
+       "height": 1198,
+       "credit": {
+        "title": "Peugeot 3008 GT Line (3BA-P845G06) rear.jpg",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Peugeot_3008_GT_Line_(3BA-P845G06)_rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "peugeot-3008-3",
+     "color": "Gris oscuro",
+     "photos": [
+      {
+       "file": "photos/peugeot-3008/3-1.webp",
+       "width": 1600,
+       "height": 1192,
+       "credit": {
+        "title": "Peugeot 3008 GT BlueHDi (LDA-P84AH01) front.jpg",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Peugeot_3008_GT_BlueHDi_(LDA-P84AH01)_front.jpg"
+       }
+      },
+      {
+       "file": "photos/peugeot-3008/3-2.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Peugeot 3008 GT BlueHDi (LDA-P84AH01) rear.jpg",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Peugeot_3008_GT_BlueHDi_(LDA-P84AH01)_rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "peugeot-3008-4",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/peugeot-3008/4-1.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Peugeot 3008 GT Line DEBUT EDITION (ABA-P845G01) front.jpg",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Peugeot_3008_GT_Line_DEBUT_EDITION_(ABA-P845G01)_front.jpg"
+       }
+      },
+      {
+       "file": "photos/peugeot-3008/4-2.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Peugeot 3008 GT Line DEBUT EDITION (ABA-P845G01) rear.jpg",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Peugeot_3008_GT_Line_DEBUT_EDITION_(ABA-P845G01)_rear.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "ford",
+   "model": "ranger",
+   "brandName": "Ford",
+   "modelName": "Ranger",
+   "body": "camioneta",
+   "doors": 4,
+   "years": [
+    2016,
+    2022
+   ],
+   "price": 27990000,
+   "weight": 6,
+   "versions": [
+    {
+     "name": "XL 2.2 4x2",
+     "engineCc": 2198,
+     "fuel": "diesel",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "XLT 3.2 4x4",
+     "engineCc": 3198,
+     "fuel": "diesel",
+     "transmission": "manual",
+     "drivetrain": "4x4",
+     "factor": 1.2
+    },
+    {
+     "name": "Limited 3.2 AT 4x4",
+     "engineCc": 3198,
+     "fuel": "diesel",
+     "transmission": "automatica",
+     "drivetrain": "4x4",
+     "factor": 1.35
+    }
+   ],
+   "sets": [
+    {
+     "id": "ford-ranger-3",
+     "color": "Naranjo",
+     "photos": [
+      {
+       "file": "photos/ford-ranger/3-1.webp",
+       "width": 1600,
+       "height": 903,
+       "credit": {
+        "title": "Ford Ranger (T6, P703) Wildtrak IMG 7320.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ford_Ranger_(T6,_P703)_Wildtrak_IMG_7320.jpg"
+       }
+      },
+      {
+       "file": "photos/ford-ranger/3-2.webp",
+       "width": 1600,
+       "height": 849,
+       "credit": {
+        "title": "Ford Ranger (T6, P703) Wildtrak IMG 7323.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ford_Ranger_(T6,_P703)_Wildtrak_IMG_7323.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ford-ranger-4",
+     "color": "Gris oscuro",
+     "photos": [
+      {
+       "file": "photos/ford-ranger/4-1.webp",
+       "width": 1600,
+       "height": 822,
+       "credit": {
+        "title": "Ford Ranger Raptor (P703) 1X7A6774.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ford_Ranger_Raptor_(P703)_1X7A6774.jpg"
+       }
+      },
+      {
+       "file": "photos/ford-ranger/4-2.webp",
+       "width": 1600,
+       "height": 868,
+       "credit": {
+        "title": "Ford Ranger Raptor (P703) 1X7A6776.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ford_Ranger_Raptor_(P703)_1X7A6776.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "volkswagen",
+   "model": "polo",
+   "brandName": "Volkswagen",
+   "modelName": "Polo",
+   "body": "hatchback",
+   "doors": 5,
+   "years": [
+    2018,
+    2024
+   ],
+   "price": 13490000,
+   "weight": 4,
+   "versions": [
+    {
+     "name": "Trendline 1.6",
+     "engineCc": 1598,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Comfortline 1.0 TSI AT",
+     "engineCc": 999,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.15
+    }
+   ],
+   "sets": [
+    {
+     "id": "volkswagen-polo-1",
+     "color": "Negro",
+     "photos": [
+      {
+       "file": "photos/volkswagen-polo/1-1.webp",
+       "width": 1600,
+       "height": 1022,
+       "credit": {
+        "title": "Volkswagen Polo VI GTI (2021) 1X7A0343.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Polo_VI_GTI_(2021)_1X7A0343.jpg"
+       }
+      },
+      {
+       "file": "photos/volkswagen-polo/1-2.webp",
+       "width": 1600,
+       "height": 1068,
+       "credit": {
+        "title": "Volkswagen Polo VI GTI (2021) 1X7A0344.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Polo_VI_GTI_(2021)_1X7A0344.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "volkswagen-polo-2",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/volkswagen-polo/2-1.webp",
+       "width": 1600,
+       "height": 900,
+       "credit": {
+        "title": "Volkswagen Polo VI GTI DSC 7034.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Polo_VI_GTI_DSC_7034.jpg"
+       }
+      },
+      {
+       "file": "photos/volkswagen-polo/2-2.webp",
+       "width": 1600,
+       "height": 1069,
+       "credit": {
+        "title": "Volkswagen Polo VI GTI DSC 7036.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Polo_VI_GTI_DSC_7036.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "volkswagen",
+   "model": "t-cross",
+   "brandName": "Volkswagen",
+   "modelName": "T-Cross",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2020,
+    2025
+   ],
+   "price": 18990000,
+   "weight": 4,
+   "versions": [
+    {
+     "name": "Trendline 1.6",
+     "engineCc": 1598,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Highline 1.4 TSI AT",
+     "engineCc": 1395,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.25
+    }
+   ],
+   "sets": [
+    {
+     "id": "volkswagen-t-cross-2",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/volkswagen-t-cross/2-1.webp",
+       "width": 1600,
+       "height": 985,
+       "credit": {
+        "title": "2019 SAIC-Volkswagen T-Cross (front).jpg",
+        "author": "User3204",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_SAIC-Volkswagen_T-Cross_(front).jpg"
+       }
+      },
+      {
+       "file": "photos/volkswagen-t-cross/2-2.webp",
+       "width": 1600,
+       "height": 1047,
+       "credit": {
+        "title": "2019 SAIC-Volkswagen T-Cross (rear).jpg",
+        "author": "User3204",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_SAIC-Volkswagen_T-Cross_(rear).jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "volkswagen-t-cross-3",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/volkswagen-t-cross/3-1.webp",
+       "width": 1600,
+       "height": 898,
+       "credit": {
+        "title": "2019 Volkswagen T-Cross R-Line TSi 1.0 Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Volkswagen_T-Cross_R-Line_TSi_1.0_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/volkswagen-t-cross/3-2.webp",
+       "width": 1600,
+       "height": 950,
+       "credit": {
+        "title": "2019 Volkswagen T-Cross R-Line TSi 1.0 Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Volkswagen_T-Cross_R-Line_TSi_1.0_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "volkswagen-t-cross-4",
+     "color": "Azul",
+     "photos": [
+      {
+       "file": "photos/volkswagen-t-cross/4-1.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "The frontview of Volkswagen T-CROSS TSI 1st Plus (3BA-C1DKR).jpg",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Volkswagen_T-CROSS_TSI_1st_Plus_(3BA-C1DKR).jpg"
+       }
+      },
+      {
+       "file": "photos/volkswagen-t-cross/4-2.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "The rearview of Volkswagen T-CROSS TSI 1st Plus (3BA-C1DKR).jpg",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_rearview_of_Volkswagen_T-CROSS_TSI_1st_Plus_(3BA-C1DKR).jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "volkswagen",
+   "model": "tiguan",
+   "brandName": "Volkswagen",
+   "modelName": "Tiguan",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2017,
+    2024
+   ],
+   "price": 29990000,
+   "weight": 3,
+   "versions": [
+    {
+     "name": "Trendline 1.4 TSI DSG",
+     "engineCc": 1395,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Highline 2.0 TSI 4Motion",
+     "engineCc": 1984,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "awd",
+     "factor": 1.25
+    }
+   ],
+   "sets": [
+    {
+     "id": "volkswagen-tiguan-1",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/volkswagen-tiguan/1-1.webp",
+       "width": 1600,
+       "height": 934,
+       "credit": {
+        "title": "Volkswagen Tiguan Allspace FL 1X7A0302.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_Allspace_FL_1X7A0302.jpg"
+       }
+      },
+      {
+       "file": "photos/volkswagen-tiguan/1-2.webp",
+       "width": 1600,
+       "height": 937,
+       "credit": {
+        "title": "Volkswagen Tiguan Allspace FL 1X7A0303.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_Allspace_FL_1X7A0303.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "volkswagen-tiguan-3",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/volkswagen-tiguan/3-1.webp",
+       "width": 1600,
+       "height": 932,
+       "credit": {
+        "title": "Volkswagen Tiguan III DSC 7191 (cropped).jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_DSC_7191_(cropped).jpg"
+       }
+      },
+      {
+       "file": "photos/volkswagen-tiguan/3-2.webp",
+       "width": 1600,
+       "height": 1069,
+       "credit": {
+        "title": "Volkswagen Tiguan III DSC 7191.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_DSC_7191.jpg"
+       }
+      },
+      {
+       "file": "photos/volkswagen-tiguan/3-3.webp",
+       "width": 1600,
+       "height": 923,
+       "credit": {
+        "title": "Volkswagen Tiguan III DSC 7193 (cropped).jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_DSC_7193_(cropped).jpg"
+       }
+      },
+      {
+       "file": "photos/volkswagen-tiguan/3-4.webp",
+       "width": 1600,
+       "height": 1069,
+       "credit": {
+        "title": "Volkswagen Tiguan III DSC 7193.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_DSC_7193.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "volkswagen",
+   "model": "amarok",
+   "brandName": "Volkswagen",
+   "modelName": "Amarok",
+   "body": "camioneta",
+   "doors": 4,
+   "years": [
+    2017,
+    2022
+   ],
+   "price": 29990000,
+   "weight": 3,
+   "versions": [
+    {
+     "name": "Trendline 2.0 TDI 4x2",
+     "engineCc": 1968,
+     "fuel": "diesel",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Highline 2.0 TDI AT 4x4",
+     "engineCc": 1968,
+     "fuel": "diesel",
+     "transmission": "automatica",
+     "drivetrain": "4x4",
+     "factor": 1.2
+    }
+   ],
+   "sets": [
+    {
+     "id": "volkswagen-amarok-1",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/volkswagen-amarok/1-1.webp",
+       "width": 1600,
+       "height": 865,
+       "credit": {
+        "title": "2019 Volkswagen Amarok Highline V6 TDi 4MOTION 3.0 Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Volkswagen_Amarok_Highline_V6_TDi_4MOTION_3.0_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/volkswagen-amarok/1-2.webp",
+       "width": 1600,
+       "height": 856,
+       "credit": {
+        "title": "2019 Volkswagen Amarok Highline V6 TDi 4MOTION 3.0 Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Volkswagen_Amarok_Highline_V6_TDi_4MOTION_3.0_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "volkswagen-amarok-4",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/volkswagen-amarok/4-1.webp",
+       "width": 1600,
+       "height": 858,
+       "credit": {
+        "title": "Volkswagen Amarok Mk2 1X7A0807.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Amarok_Mk2_1X7A0807.jpg"
+       }
+      },
+      {
+       "file": "photos/volkswagen-amarok/4-2.webp",
+       "width": 1600,
+       "height": 914,
+       "credit": {
+        "title": "Volkswagen Amarok Mk2 1X7A0808.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Amarok_Mk2_1X7A0808.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "subaru",
+   "model": "forester",
+   "brandName": "Subaru",
+   "modelName": "Forester",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2019,
+    2025
+   ],
+   "price": 29990000,
+   "weight": 3,
+   "versions": [
+    {
+     "name": "2.0i CVT AWD",
+     "engineCc": 1995,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "awd",
+     "factor": 1.0
+    },
+    {
+     "name": "2.0i-S CVT AWD",
+     "engineCc": 1995,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "awd",
+     "factor": 1.12
+    }
+   ],
+   "sets": [
+    {
+     "id": "subaru-forester-4",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/subaru-forester/4-1.webp",
+       "width": 1600,
+       "height": 1076,
+       "credit": {
+        "title": "Subaru Forester (SL) e-BOXER DSC 8809.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Subaru_Forester_(SL)_e-BOXER_DSC_8809.jpg"
+       }
+      },
+      {
+       "file": "photos/subaru-forester/4-2.webp",
+       "width": 1600,
+       "height": 920,
+       "credit": {
+        "title": "Subaru Forester (SL) e-BOXER DSC 8811.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Subaru_Forester_(SL)_e-BOXER_DSC_8811.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "subaru",
+   "model": "xv",
+   "brandName": "Subaru",
+   "modelName": "XV",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2018,
+    2023
+   ],
+   "price": 23990000,
+   "weight": 3,
+   "versions": [
+    {
+     "name": "2.0i CVT AWD",
+     "engineCc": 1995,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "awd",
+     "factor": 1.0
+    },
+    {
+     "name": "2.0i-S CVT AWD",
+     "engineCc": 1995,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "awd",
+     "factor": 1.1
+    }
+   ],
+   "sets": [
+    {
+     "id": "subaru-xv-1",
+     "color": "Gris",
+     "photos": [
+      {
+       "file": "photos/subaru-xv/1-1.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Subaru XV 2.0i-S EyeSight (GT7) front.jpg",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Subaru_XV_2.0i-S_EyeSight_(GT7)_front.jpg"
+       }
+      },
+      {
+       "file": "photos/subaru-xv/1-2.webp",
+       "width": 1600,
+       "height": 1186,
+       "credit": {
+        "title": "Subaru XV 2.0i-S EyeSight (GT7) rear.jpg",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Subaru_XV_2.0i-S_EyeSight_(GT7)_rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "subaru-xv-4",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/subaru-xv/4-1.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "2019 Subaru XV 2.0i-P GT Edition (1).jpg",
+        "author": "Bindydad123",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Subaru_XV_2.0i-P_GT_Edition_(1).jpg"
+       }
+      },
+      {
+       "file": "photos/subaru-xv/4-2.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "2019 Subaru XV 2.0i-P GT Edition (21).jpg",
+        "author": "Bindydad123",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Subaru_XV_2.0i-P_GT_Edition_(21).jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "honda",
+   "model": "cr-v",
+   "brandName": "Honda",
+   "modelName": "CR-V",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2017,
+    2022
+   ],
+   "price": 31990000,
+   "weight": 3,
+   "versions": [
+    {
+     "name": "LX 2.4 CVT",
+     "engineCc": 2356,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "EXL 1.5 Turbo CVT AWD",
+     "engineCc": 1498,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "awd",
+     "factor": 1.18
+    }
+   ],
+   "sets": [
+    {
+     "id": "honda-cr-v-1",
+     "color": "Negro",
+     "photos": [
+      {
+       "file": "photos/honda-cr-v/1-1.webp",
+       "width": 1600,
+       "height": 909,
+       "credit": {
+        "title": "2022 Dongfeng-Honda CR-V (front).jpg",
+        "author": "User3204",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Dongfeng-Honda_CR-V_(front).jpg"
+       }
+      },
+      {
+       "file": "photos/honda-cr-v/1-2.webp",
+       "width": 1600,
+       "height": 983,
+       "credit": {
+        "title": "2022 Dongfeng-Honda CR-V (rear).jpg",
+        "author": "User3204",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Dongfeng-Honda_CR-V_(rear).jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "honda-cr-v-2",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/honda-cr-v/2-1.webp",
+       "width": 1600,
+       "height": 862,
+       "credit": {
+        "title": "2018 Honda CR-V (RW MY18) +Sport 2WD wagon (2018-10-22) 01.jpg",
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Honda_CR-V_(RW_MY18)_%2BSport_2WD_wagon_(2018-10-22)_01.jpg"
+       }
+      },
+      {
+       "file": "photos/honda-cr-v/2-2.webp",
+       "width": 1600,
+       "height": 893,
+       "credit": {
+        "title": "2018 Honda CR-V (RW MY18) +Sport 2WD wagon (2018-10-22) 02.jpg",
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_Honda_CR-V_(RW_MY18)_%2BSport_2WD_wagon_(2018-10-22)_02.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "honda-cr-v-4",
+     "color": "Negro",
+     "photos": [
+      {
+       "file": "photos/honda-cr-v/4-1.webp",
+       "width": 1600,
+       "height": 919,
+       "credit": {
+        "title": "Honda CR-V (6th generation) hybrid 1X7A1956.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Honda_CR-V_(6th_generation)_hybrid_1X7A1956.jpg"
+       }
+      },
+      {
+       "file": "photos/honda-cr-v/4-2.webp",
+       "width": 1600,
+       "height": 1068,
+       "credit": {
+        "title": "Honda CR-V (6th generation) hybrid 1X7A1957.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Honda_CR-V_(6th_generation)_hybrid_1X7A1957.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "honda",
+   "model": "civic",
+   "brandName": "Honda",
+   "modelName": "Civic",
+   "body": "sedan",
+   "doors": 4,
+   "years": [
+    2016,
+    2021
+   ],
+   "price": 21990000,
+   "weight": 3,
+   "versions": [
+    {
+     "name": "EX 2.0 CVT",
+     "engineCc": 1996,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Touring 1.5 Turbo CVT",
+     "engineCc": 1498,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.18
+    }
+   ],
+   "sets": [
+    {
+     "id": "honda-civic-3",
+     "color": "Azul",
+     "photos": [
+      {
+       "file": "photos/honda-civic/3-1.webp",
+       "width": 1600,
+       "height": 891,
+       "credit": {
+        "title": "Honda Civic (2021) sedan Sport DSC 7054.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Honda_Civic_(2021)_sedan_Sport_DSC_7054.jpg"
+       }
+      },
+      {
+       "file": "photos/honda-civic/3-2.webp",
+       "width": 1600,
+       "height": 815,
+       "credit": {
+        "title": "Honda Civic (2021) sedan Sport DSC 7055.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Honda_Civic_(2021)_sedan_Sport_DSC_7055.jpg"
+       }
+      },
+      {
+       "file": "photos/honda-civic/3-3.webp",
+       "width": 1600,
+       "height": 847,
+       "credit": {
+        "title": "Honda Civic (2021) sedan Sport DSC 7056.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Honda_Civic_(2021)_sedan_Sport_DSC_7056.jpg"
+       }
+      },
+      {
+       "file": "photos/honda-civic/3-4.webp",
+       "width": 1600,
+       "height": 843,
+       "credit": {
+        "title": "Honda Civic (2021) sedan Sport DSC 7057.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Honda_Civic_(2021)_sedan_Sport_DSC_7057.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "jeep",
+   "model": "renegade",
+   "brandName": "Jeep",
+   "modelName": "Renegade",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2016,
+    2023
+   ],
+   "price": 19990000,
+   "weight": 3,
+   "versions": [
+    {
+     "name": "Sport 1.8",
+     "engineCc": 1747,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Longitude 1.8 AT",
+     "engineCc": 1747,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.1
+    },
+    {
+     "name": "Trailhawk 2.4 AT 4x4",
+     "engineCc": 2360,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x4",
+     "factor": 1.3
+    }
+   ],
+   "sets": [
+    {
+     "id": "jeep-renegade-1",
+     "color": "Verde oliva",
+     "photos": [
+      {
+       "file": "photos/jeep-renegade/1-1.webp",
+       "width": 1600,
+       "height": 1092,
+       "credit": {
+        "title": "2015 Jeep Renegade Longitude - 1368cc 1.4 (140PS) Manual - Commando Green - 02-2024, Front.jpg",
+        "author": "Harvey Bold",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2015_Jeep_Renegade_Longitude_-_1368cc_1.4_(140PS)_Manual_-_Commando_Green_-_02-2024,_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/jeep-renegade/1-2.webp",
+       "width": 1600,
+       "height": 1153,
+       "credit": {
+        "title": "2015 Jeep Renegade Longitude - 1368cc 1.4 (140PS) Manual - Commando Green - 02-2024, Rear.jpg",
+        "author": "Harvey Bold",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2015_Jeep_Renegade_Longitude_-_1368cc_1.4_(140PS)_Manual_-_Commando_Green_-_02-2024,_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "jeep-renegade-2",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/jeep-renegade/2-1.webp",
+       "width": 1600,
+       "height": 906,
+       "credit": {
+        "title": "2016 Jeep Renegade Limited Multijet 4X4 2.0 Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Jeep_Renegade_Limited_Multijet_4X4_2.0_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/jeep-renegade/2-2.webp",
+       "width": 1600,
+       "height": 957,
+       "credit": {
+        "title": "2016 Jeep Renegade Limited Multijet 4X4 2.0 Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Jeep_Renegade_Limited_Multijet_4X4_2.0_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "jeep-renegade-3",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/jeep-renegade/3-1.webp",
+       "width": 1600,
+       "height": 942,
+       "credit": {
+        "title": "2015 Jeep Renegade Latitude (Colorado Red), front right.jpg",
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2015_Jeep_Renegade_Latitude_(Colorado_Red),_front_right.jpg"
+       }
+      },
+      {
+       "file": "photos/jeep-renegade/3-2.webp",
+       "width": 1600,
+       "height": 948,
+       "credit": {
+        "title": "2015 Jeep Renegade Latitude (Colorado Red), rear right.jpg",
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2015_Jeep_Renegade_Latitude_(Colorado_Red),_rear_right.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "jeep-renegade-4",
+     "color": "Naranjo",
+     "photos": [
+      {
+       "file": "photos/jeep-renegade/4-1.webp",
+       "width": 1600,
+       "height": 962,
+       "credit": {
+        "title": "Jeep Renegade 2.0 MultiJet 4WD Trailhawk – Frontansicht, 21. Februar 2016, Düsseldorf.jpg",
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Jeep_Renegade_2.0_MultiJet_4WD_Trailhawk_%E2%80%93_Frontansicht,_21._Februar_2016,_D%C3%BCsseldorf.jpg"
+       }
+      },
+      {
+       "file": "photos/jeep-renegade/4-2.webp",
+       "width": 1600,
+       "height": 975,
+       "credit": {
+        "title": "Jeep Renegade 2.0 MultiJet 4WD Trailhawk – Heckansicht, 21. Februar 2016, Düsseldorf.jpg",
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Jeep_Renegade_2.0_MultiJet_4WD_Trailhawk_%E2%80%93_Heckansicht,_21._Februar_2016,_D%C3%BCsseldorf.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "jeep",
+   "model": "compass",
+   "brandName": "Jeep",
+   "modelName": "Compass",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2018,
+    2024
+   ],
+   "price": 29990000,
+   "weight": 3,
+   "versions": [
+    {
+     "name": "Sport 2.4 AT",
+     "engineCc": 2360,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Limited 2.4 AT 4x4",
+     "engineCc": 2360,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x4",
+     "factor": 1.18
+    }
+   ],
+   "sets": [
+    {
+     "id": "jeep-compass-1",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/jeep-compass/1-1.webp",
+       "width": 1600,
+       "height": 1181,
+       "credit": {
+        "title": "Jeep COMPASS LIMITED (ABA-M624) front.jpg",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jeep_COMPASS_LIMITED_(ABA-M624)_front.jpg"
+       }
+      },
+      {
+       "file": "photos/jeep-compass/1-2.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Jeep COMPASS LIMITED (ABA-M624) rear.jpg",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jeep_COMPASS_LIMITED_(ABA-M624)_rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "jeep-compass-3",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/jeep-compass/3-1.webp",
+       "width": 1600,
+       "height": 977,
+       "credit": {
+        "title": "Jeep Compass (MP) PHEV Facelift 1X7A0139.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jeep_Compass_(MP)_PHEV_Facelift_1X7A0139.jpg"
+       }
+      },
+      {
+       "file": "photos/jeep-compass/3-2.webp",
+       "width": 1600,
+       "height": 942,
+       "credit": {
+        "title": "Jeep Compass (MP) PHEV Facelift 1X7A0140.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jeep_Compass_(MP)_PHEV_Facelift_1X7A0140.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "mg",
+   "model": "zs",
+   "brandName": "MG",
+   "modelName": "ZS",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2018,
+    2024
+   ],
+   "price": 13990000,
+   "weight": 4,
+   "versions": [
+    {
+     "name": "STD 1.5",
+     "engineCc": 1498,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "COM 1.5 AT",
+     "engineCc": 1498,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.12
+    }
+   ],
+   "sets": [
+    {
+     "id": "mg-zs-2",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/mg-zs/2-1.webp",
+       "width": 1600,
+       "height": 1067,
+       "credit": {
+        "title": "2024 MG ZS Hybrid+ (France) front view.png",
+        "author": "La Revue Automobile",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_MG_ZS_Hybrid%2B_(France)_front_view.png"
+       }
+      },
+      {
+       "file": "photos/mg-zs/2-2.webp",
+       "width": 1600,
+       "height": 1068,
+       "credit": {
+        "title": "2024 MG ZS Hybrid+ (France) rear view.jpg",
+        "author": "La Revue Automobile",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_MG_ZS_Hybrid%2B_(France)_rear_view.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mg-zs-3",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/mg-zs/3-1.webp",
+       "width": 1600,
+       "height": 1077,
+       "credit": {
+        "title": "2018 MG ZS Exclusive 1.5 Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_MG_ZS_Exclusive_1.5_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/mg-zs/3-2.webp",
+       "width": 1600,
+       "height": 1136,
+       "credit": {
+        "title": "2018 MG ZS Exclusive 1.5 Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_MG_ZS_Exclusive_1.5_Rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mg-zs-4",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/mg-zs/4-1.webp",
+       "width": 1600,
+       "height": 972,
+       "credit": {
+        "title": "2018 MG ZS Exclusive Turbo Automatic 1.0 Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_MG_ZS_Exclusive_Turbo_Automatic_1.0_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/mg-zs/4-2.webp",
+       "width": 1600,
+       "height": 932,
+       "credit": {
+        "title": "2018 MG ZS Exclusive Turbo Automatic 1.0 Rear.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_MG_ZS_Exclusive_Turbo_Automatic_1.0_Rear.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "renault",
+   "model": "duster",
+   "brandName": "Renault",
+   "modelName": "Duster",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2018,
+    2024
+   ],
+   "price": 14990000,
+   "weight": 4,
+   "versions": [
+    {
+     "name": "Zen 1.6",
+     "engineCc": 1598,
+     "fuel": "bencina",
+     "transmission": "manual",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Intens 1.3 Turbo CVT",
+     "engineCc": 1332,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.18
+    },
+    {
+     "name": "Intens 1.5 dCi 4x4",
+     "engineCc": 1461,
+     "fuel": "diesel",
+     "transmission": "manual",
+     "drivetrain": "4x4",
+     "factor": 1.22
+    }
+   ],
+   "sets": [
+    {
+     "id": "renault-duster-1",
+     "color": "Gris oscuro",
+     "photos": [
+      {
+       "file": "photos/renault-duster/1-1.webp",
+       "width": 1600,
+       "height": 1067,
+       "credit": {
+        "title": "Dacia Duster 2025 Front 1 (cropped 2).jpg",
+        "author": "Mihnea Lazăr",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_2025_Front_1_(cropped_2).jpg"
+       }
+      },
+      {
+       "file": "photos/renault-duster/1-2.webp",
+       "width": 1600,
+       "height": 1067,
+       "credit": {
+        "title": "Dacia Duster 2025 Front 1 (cropped).jpg",
+        "author": "Mihnea Lazăr",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_2025_Front_1_(cropped).jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "renault-duster-2",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/renault-duster/2-1.webp",
+       "width": 1600,
+       "height": 1071,
+       "credit": {
+        "title": "2024 Dacia Duster front.jpg",
+        "author": "Corvettec6r",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Dacia_Duster_front.jpg"
+       }
+      },
+      {
+       "file": "photos/renault-duster/2-2.webp",
+       "width": 1600,
+       "height": 1139,
+       "credit": {
+        "title": "2024 Dacia Duster rear.jpg",
+        "author": "Corvettec6r",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Dacia_Duster_rear.jpg"
+       }
+      },
+      {
+       "file": "photos/renault-duster/2-3.webp",
+       "width": 1600,
+       "height": 1196,
+       "credit": {
+        "title": "Dacia Duster III rear.jpg",
+        "author": "Corvettec6r",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_III_rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "renault-duster-3",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/renault-duster/3-1.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Dacia Duster HS FL Glacier White (1).jpg",
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_HS_FL_Glacier_White_(1).jpg"
+       }
+      },
+      {
+       "file": "photos/renault-duster/3-2.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Dacia Duster HS FL Glacier White (2).jpg",
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_HS_FL_Glacier_White_(2).jpg"
+       }
+      },
+      {
+       "file": "photos/renault-duster/3-3.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Dacia Duster HS FL Glacier White (3).jpg",
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_HS_FL_Glacier_White_(3).jpg"
+       }
+      },
+      {
+       "file": "photos/renault-duster/3-4.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Dacia Duster HS FL Glacier White (4).jpg",
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_HS_FL_Glacier_White_(4).jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "bmw",
+   "model": "x1",
+   "brandName": "BMW",
+   "modelName": "X1",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2016,
+    2022
+   ],
+   "price": 39990000,
+   "weight": 2,
+   "versions": [
+    {
+     "name": "sDrive18i 1.5 AT",
+     "engineCc": 1499,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "sDrive20i 2.0 AT",
+     "engineCc": 1998,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.12
+    }
+   ],
+   "sets": [
+    {
+     "id": "bmw-x1-1",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/bmw-x1/1-2.webp",
+       "width": 1600,
+       "height": 1117,
+       "credit": {
+        "title": "2023-12 BMW iX1 charging front.jpg",
+        "author": "Wikisympathisant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023-12_BMW_iX1_charging_front.jpg"
+       }
+      },
+      {
+       "file": "photos/bmw-x1/1-3.webp",
+       "width": 1600,
+       "height": 1058,
+       "credit": {
+        "title": "2023-12 BMW iX1 charging rear.jpg",
+        "author": "Wikisympathisant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023-12_BMW_iX1_charging_rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "bmw-x1-2",
+     "color": "Azul",
+     "photos": [
+      {
+       "file": "photos/bmw-x1/2-1.webp",
+       "width": 1600,
+       "height": 1068,
+       "credit": {
+        "title": "2019 BMW X1 xDrive20i blue front.jpg",
+        "author": "Throwawayacc222",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_BMW_X1_xDrive20i_blue_front.jpg"
+       }
+      },
+      {
+       "file": "photos/bmw-x1/2-2.webp",
+       "width": 1600,
+       "height": 1040,
+       "credit": {
+        "title": "2019 BMW X1 xDrive20i blue rear.jpg",
+        "author": "Throwawayacc222",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_BMW_X1_xDrive20i_blue_rear.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "bmw",
+   "model": "serie-3",
+   "brandName": "BMW",
+   "modelName": "Serie 3",
+   "body": "sedan",
+   "doors": 4,
+   "years": [
+    2019,
+    2025
+   ],
+   "price": 44990000,
+   "weight": 2,
+   "versions": [
+    {
+     "name": "320i 2.0 AT",
+     "engineCc": 1998,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "330i M Sport 2.0 AT",
+     "engineCc": 1998,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.2
+    }
+   ],
+   "sets": [
+    {
+     "id": "bmw-serie-3-1",
+     "color": "Azul",
+     "photos": [
+      {
+       "file": "photos/bmw-serie-3/1-1.webp",
+       "width": 1600,
+       "height": 990,
+       "credit": {
+        "title": "2019 BMW 330i M Sport 2.0 Front.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_BMW_330i_M_Sport_2.0_Front.jpg"
+       }
+      },
+      {
+       "file": "photos/bmw-serie-3/1-2.webp",
+       "width": 1600,
+       "height": 1172,
+       "credit": {
+        "title": "2019 BMW 330i M Sport Rear crop.jpg",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_BMW_330i_M_Sport_Rear_crop.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "bmw-serie-3-2",
+     "color": "Negro",
+     "photos": [
+      {
+       "file": "photos/bmw-serie-3/2-3.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "BMW 3-Series (G20) 330i xDrive (2024) (54017667555).jpg",
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:BMW_3-Series_(G20)_330i_xDrive_(2024)_(54017667555).jpg"
+       }
+      },
+      {
+       "file": "photos/bmw-serie-3/2-4.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "BMW 3-Series (G20) 330i xDrive (2024) (54017667620).jpg",
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:BMW_3-Series_(G20)_330i_xDrive_(2024)_(54017667620).jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "bmw-serie-3-4",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/bmw-serie-3/4-1.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "BMW 3-Series (52823659891).jpg",
+        "author": "Jason Lawrence from New York",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:BMW_3-Series_(52823659891).jpg"
+       }
+      },
+      {
+       "file": "photos/bmw-serie-3/4-2.webp",
+       "width": 1600,
+       "height": 1188,
+       "credit": {
+        "title": "BMW 3-Series (52823659926).jpg",
+        "author": "Jason Lawrence from New York",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:BMW_3-Series_(52823659926).jpg"
+       }
+      },
+      {
+       "file": "photos/bmw-serie-3/4-3.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "BMW 3-Series (52824098028).jpg",
+        "author": "Jason Lawrence from New York",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:BMW_3-Series_(52824098028).jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "mercedes-benz",
+   "model": "clase-c",
+   "brandName": "Mercedes-Benz",
+   "modelName": "Clase C",
+   "body": "sedan",
+   "doors": 4,
+   "years": [
+    2015,
+    2021
+   ],
+   "price": 41990000,
+   "weight": 2,
+   "versions": [
+    {
+     "name": "C 180 1.6 AT",
+     "engineCc": 1595,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "C 200 2.0 AT",
+     "engineCc": 1991,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.12
+    }
+   ],
+   "sets": [
+    {
+     "id": "mercedes-benz-clase-c-1",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/mercedes-benz-clase-c/1-1.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Mercedes-Benz C-Class W205 FL silver (1).jpg",
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C-Class_W205_FL_silver_(1).jpg"
+       }
+      },
+      {
+       "file": "photos/mercedes-benz-clase-c/1-2.webp",
+       "width": 1600,
+       "height": 1200,
+       "credit": {
+        "title": "Mercedes-Benz C-Class W205 FL silver (2).jpg",
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C-Class_W205_FL_silver_(2).jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mercedes-benz-clase-c-3",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/mercedes-benz-clase-c/3-1.webp",
+       "width": 1600,
+       "height": 821,
+       "credit": {
+        "title": "Mercedes-Benz C 220 BlueTEC Exclusive (W 205) – Frontansicht, 12. Juli 2014, Düsseldorf.jpg",
+        "author": "M 93",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C_220_BlueTEC_Exclusive_(W_205)_%E2%80%93_Frontansicht,_12._Juli_2014,_D%C3%BCsseldorf.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "audi",
+   "model": "a3",
+   "brandName": "Audi",
+   "modelName": "A3",
+   "body": "hatchback",
+   "doors": 5,
+   "years": [
+    2017,
+    2020
+   ],
+   "price": 27990000,
+   "weight": 2,
+   "versions": [
+    {
+     "name": "Sportback 1.4 TFSI S tronic",
+     "engineCc": 1395,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.0
+    },
+    {
+     "name": "Sportback 2.0 TFSI S tronic",
+     "engineCc": 1984,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "4x2",
+     "factor": 1.18
+    }
+   ],
+   "sets": [
+    {
+     "id": "audi-a3-1",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/audi-a3/1-1.webp",
+       "width": 1600,
+       "height": 1116,
+       "credit": {
+        "title": "Audi A3 SportBack 2017 (front).jpg",
+        "author": "Peulle",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Audi_A3_SportBack_2017_(front).jpg"
+       }
+      },
+      {
+       "file": "photos/audi-a3/1-2.webp",
+       "width": 1600,
+       "height": 1052,
+       "credit": {
+        "title": "Audi A3 SportBack 2017 (rear).jpg",
+        "author": "Peulle",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Audi_A3_SportBack_2017_(rear).jpg"
+       }
+      },
+      {
+       "file": "photos/audi-a3/1-3.webp",
+       "width": 1600,
+       "height": 1060,
+       "credit": {
+        "title": "Audi A3 SportBack 2017 (side).jpg",
+        "author": "Peulle",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Audi_A3_SportBack_2017_(side).jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "audi-a3-2",
+     "color": "Rojo",
+     "photos": [
+      {
+       "file": "photos/audi-a3/2-1.webp",
+       "width": 1600,
+       "height": 958,
+       "credit": {
+        "title": "Audi A3 SportBack 2017 (front right side).jpg",
+        "author": "Peulle",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Audi_A3_SportBack_2017_(front_right_side).jpg"
+       }
+      },
+      {
+       "file": "photos/audi-a3/2-2.webp",
+       "width": 1600,
+       "height": 1060,
+       "credit": {
+        "title": "Audi A3 SportBack 2017 (rear right side).jpg",
+        "author": "Peulle",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Audi_A3_SportBack_2017_(rear_right_side).jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "volvo",
+   "model": "xc60",
+   "brandName": "Volvo",
+   "modelName": "XC60",
+   "body": "suv",
+   "doors": 5,
+   "years": [
+    2018,
+    2024
+   ],
+   "price": 49990000,
+   "weight": 2,
+   "versions": [
+    {
+     "name": "T5 Momentum 2.0 AWD",
+     "engineCc": 1969,
+     "fuel": "bencina",
+     "transmission": "automatica",
+     "drivetrain": "awd",
+     "factor": 1.0
+    },
+    {
+     "name": "T8 Inscription Recharge",
+     "engineCc": 1969,
+     "fuel": "hibrido",
+     "transmission": "automatica",
+     "drivetrain": "awd",
+     "factor": 1.25
+    }
+   ],
+   "sets": [
+    {
+     "id": "volvo-xc60-1",
+     "color": "Gris oscuro",
+     "photos": [
+      {
+       "file": "photos/volvo-xc60/1-1.webp",
+       "width": 1600,
+       "height": 1028,
+       "credit": {
+        "title": "Volvo XC60 B5 AWD Pine Grey Metallic CN-spec diplomatic front right.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Volvo_XC60_B5_AWD_Pine_Grey_Metallic_CN-spec_diplomatic_front_right.jpg"
+       }
+      },
+      {
+       "file": "photos/volvo-xc60/1-2.webp",
+       "width": 1600,
+       "height": 1028,
+       "credit": {
+        "title": "Volvo XC60 B5 AWD Pine Grey Metallic CN-spec diplomatic rear right.jpg",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Volvo_XC60_B5_AWD_Pine_Grey_Metallic_CN-spec_diplomatic_rear_right.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "volvo-xc60-2",
+     "color": "Blanco",
+     "photos": [
+      {
+       "file": "photos/volvo-xc60/2-1.webp",
+       "width": 1600,
+       "height": 836,
+       "credit": {
+        "title": "2023 Volvo XC60 T8 R-Line front.jpg",
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Volvo_XC60_T8_R-Line_front.jpg"
+       }
+      },
+      {
+       "file": "photos/volvo-xc60/2-2.webp",
+       "width": 1600,
+       "height": 836,
+       "credit": {
+        "title": "2023 Volvo XC60 T8 R-Line rear.jpg",
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_Volvo_XC60_T8_R-Line_rear.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "volvo-xc60-3",
+     "color": "Plata",
+     "photos": [
+      {
+       "file": "photos/volvo-xc60/3-1.webp",
+       "width": 1600,
+       "height": 951,
+       "credit": {
+        "title": "Volvo XC60 (SPA) FL 1X7A6405.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Volvo_XC60_(SPA)_FL_1X7A6405.jpg"
+       }
+      },
+      {
+       "file": "photos/volvo-xc60/3-2.webp",
+       "width": 1600,
+       "height": 1068,
+       "credit": {
+        "title": "Volvo XC60 (SPA) FL 1X7A6406.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Volvo_XC60_(SPA)_FL_1X7A6406.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "minimal": [
+  "toyota-rav4-3",
+  "toyota-hilux-2",
+  "suzuki-jimny-1",
+  "kia-sportage-2",
+  "hyundai-tucson-1",
+  "nissan-kicks-3",
+  "mazda-cx-5-3",
+  "peugeot-208-3",
+  "toyota-corolla-4",
+  "kia-morning-3",
+  "jeep-renegade-2",
+  "volvo-xc60-2"
+ ]
+}

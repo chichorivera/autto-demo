@@ -1,0 +1,464 @@
+{
+ "minimal": [
+  "toyota-rav4-3",
+  "toyota-hilux-2",
+  "suzuki-jimny-1",
+  "kia-sportage-2",
+  "hyundai-tucson-1",
+  "nissan-kicks-3",
+  "mazda-cx-5-3",
+  "peugeot-208-3",
+  "toyota-corolla-4",
+  "kia-morning-3",
+  "jeep-renegade-2",
+  "volvo-xc60-2"
+ ],
+ "sets": {
+  "suzuki-swift-1": {
+   "color": "Azul"
+  },
+  "suzuki-swift-2": {
+   "color": "Rojo",
+   "drop": [
+    4
+   ]
+  },
+  "suzuki-swift-3": {
+   "color": "Verde menta"
+  },
+  "suzuki-swift-4": {
+   "color": "Naranjo"
+  },
+  "suzuki-baleno-1": {
+   "color": "Gris oscuro"
+  },
+  "suzuki-baleno-2": {
+   "color": "Rojo"
+  },
+  "suzuki-baleno-3": {
+   "color": "Gris"
+  },
+  "suzuki-baleno-4": {
+   "color": "Azul"
+  },
+  "suzuki-vitara-3": {
+   "color": "Blanco"
+  },
+  "suzuki-vitara-4": {
+   "color": "Rojo"
+  },
+  "suzuki-jimny-1": {
+   "color": "Celeste"
+  },
+  "suzuki-jimny-2": {
+   "color": "Verde lima",
+   "drop": [
+    2,
+    4
+   ]
+  },
+  "suzuki-jimny-4": {
+   "color": "Gris"
+  },
+  "chevrolet-onix-1": {
+   "color": "Blanco",
+   "drop": [
+    3
+   ]
+  },
+  "chevrolet-onix-2": {
+   "color": "Blanco"
+  },
+  "chevrolet-onix-3": {
+   "color": "Gris"
+  },
+  "chevrolet-onix-4": {
+   "color": "Blanco",
+   "drop": [
+    2
+   ]
+  },
+  "chevrolet-tracker-1": {
+   "color": "Gris"
+  },
+  "chevrolet-tracker-2": {
+   "color": "Gris"
+  },
+  "chevrolet-tracker-4": {
+   "color": "Azul"
+  },
+  "chevrolet-colorado-1": {
+   "color": "Gris oscuro"
+  },
+  "hyundai-accent-1": {
+   "color": "Amarillo"
+  },
+  "hyundai-accent-4": {
+   "color": "Plata"
+  },
+  "hyundai-grand-i10-4": {
+   "color": "Plata"
+  },
+  "hyundai-creta-1": {
+   "color": "Gris"
+  },
+  "hyundai-creta-4": {
+   "color": "Azul oscuro",
+   "drop": [
+    1
+   ]
+  },
+  "hyundai-tucson-1": {
+   "color": "Blanco"
+  },
+  "hyundai-tucson-2": {
+   "color": "Gris oscuro",
+   "drop": [
+    4
+   ]
+  },
+  "kia-morning-1": {
+   "color": "Gris"
+  },
+  "kia-morning-2": {
+   "color": "Plata"
+  },
+  "kia-morning-3": {
+   "color": "Celeste"
+  },
+  "kia-morning-4": {
+   "color": "Gris oscuro"
+  },
+  "kia-rio-1": {
+   "color": "Blanco"
+  },
+  "kia-rio-3": {
+   "color": "Gris"
+  },
+  "kia-cerato-1": {
+   "color": "Gris",
+   "drop": [
+    3
+   ]
+  },
+  "kia-cerato-2": {
+   "color": "Blanco"
+  },
+  "kia-cerato-3": {
+   "color": "Rojo"
+  },
+  "kia-seltos-2": {
+   "color": "Verde oscuro"
+  },
+  "kia-seltos-4": {
+   "color": "Blanco"
+  },
+  "kia-sportage-1": {
+   "color": "Naranjo"
+  },
+  "kia-sportage-2": {
+   "color": "Blanco"
+  },
+  "kia-sportage-3": {
+   "color": "Negro",
+   "drop": [
+    1
+   ]
+  },
+  "kia-sportage-4": {
+   "color": "Gris"
+  },
+  "nissan-versa-1": {
+   "color": "Plata"
+  },
+  "nissan-versa-2": {
+   "color": "Rojo"
+  },
+  "nissan-versa-4": {
+   "color": "Azul"
+  },
+  "nissan-kicks-1": {
+   "color": "Naranjo"
+  },
+  "nissan-kicks-3": {
+   "color": "Azul"
+  },
+  "nissan-kicks-4": {
+   "color": "Plata"
+  },
+  "nissan-qashqai-1": {
+   "color": "Gris"
+  },
+  "nissan-qashqai-2": {
+   "color": "Celeste"
+  },
+  "nissan-x-trail-4": {
+   "color": "Rojo"
+  },
+  "nissan-navara-2": {
+   "color": "Blanco"
+  },
+  "mazda-mazda-2-1": {
+   "color": "Blanco"
+  },
+  "mazda-mazda-2-2": {
+   "color": "Gris oscuro"
+  },
+  "mazda-mazda-2-3": {
+   "color": "Rojo"
+  },
+  "mazda-mazda-3-4": {
+   "color": "Rojo"
+  },
+  "mazda-cx-30-3": {
+   "color": "Blanco"
+  },
+  "mazda-cx-30-4": {
+   "color": "Gris"
+  },
+  "mazda-cx-5-1": {
+   "color": "Gris oscuro"
+  },
+  "mazda-cx-5-2": {
+   "color": "Gris"
+  },
+  "mazda-cx-5-3": {
+   "color": "Rojo"
+  },
+  "mazda-bt-50-1": {
+   "color": "Gris"
+  },
+  "mazda-bt-50-4": {
+   "color": "Blanco"
+  },
+  "mitsubishi-l200-2": {
+   "color": "Gris oscuro"
+  },
+  "mitsubishi-l200-4": {
+   "color": "Café"
+  },
+  "mitsubishi-outlander-1": {
+   "color": "Plata"
+  },
+  "mitsubishi-outlander-4": {
+   "color": "Negro"
+  },
+  "peugeot-208-2": {
+   "color": "Gris"
+  },
+  "peugeot-208-3": {
+   "color": "Azul"
+  },
+  "peugeot-208-4": {
+   "color": "Azul"
+  },
+  "peugeot-2008-1": {
+   "color": "Rojo"
+  },
+  "peugeot-2008-2": {
+   "color": "Naranjo"
+  },
+  "peugeot-2008-3": {
+   "color": "Plata"
+  },
+  "peugeot-3008-1": {
+   "color": "Negro"
+  },
+  "peugeot-3008-2": {
+   "color": "Azul"
+  },
+  "peugeot-3008-3": {
+   "color": "Gris oscuro"
+  },
+  "peugeot-3008-4": {
+   "color": "Blanco"
+  },
+  "ford-ranger-3": {
+   "color": "Naranjo"
+  },
+  "ford-ranger-4": {
+   "color": "Gris oscuro"
+  },
+  "volkswagen-polo-1": {
+   "color": "Negro"
+  },
+  "volkswagen-polo-2": {
+   "color": "Gris"
+  },
+  "volkswagen-t-cross-2": {
+   "color": "Blanco"
+  },
+  "volkswagen-t-cross-3": {
+   "color": "Plata"
+  },
+  "volkswagen-t-cross-4": {
+   "color": "Azul"
+  },
+  "volkswagen-tiguan-1": {
+   "color": "Gris",
+   "drop": [
+    3
+   ]
+  },
+  "volkswagen-tiguan-3": {
+   "color": "Blanco"
+  },
+  "volkswagen-amarok-1": {
+   "color": "Gris"
+  },
+  "volkswagen-amarok-4": {
+   "color": "Plata"
+  },
+  "subaru-forester-4": {
+   "color": "Plata"
+  },
+  "subaru-xv-1": {
+   "color": "Gris"
+  },
+  "subaru-xv-4": {
+   "color": "Blanco",
+   "drop": [
+    3,
+    4
+   ]
+  },
+  "honda-cr-v-1": {
+   "color": "Negro"
+  },
+  "honda-cr-v-2": {
+   "color": "Plata"
+  },
+  "honda-cr-v-4": {
+   "color": "Negro"
+  },
+  "toyota-yaris-2": {
+   "color": "Blanco"
+  },
+  "toyota-corolla-1": {
+   "color": "Gris oscuro"
+  },
+  "toyota-corolla-4": {
+   "color": "Blanco"
+  },
+  "toyota-corolla-cross-1": {
+   "color": "Plata"
+  },
+  "toyota-corolla-cross-2": {
+   "color": "Blanco"
+  },
+  "toyota-corolla-cross-4": {
+   "color": "Blanco",
+   "drop": [
+    3
+   ]
+  },
+  "toyota-rav4-3": {
+   "color": "Rojo"
+  },
+  "toyota-rav4-4": {
+   "color": "Plata",
+   "drop": [
+    3,
+    4
+   ]
+  },
+  "toyota-hilux-2": {
+   "color": "Gris oscuro"
+  },
+  "toyota-hilux-4": {
+   "color": "Rojo"
+  },
+  "toyota-land-cruiser-prado-3": {
+   "color": "Gris"
+  },
+  "toyota-land-cruiser-prado-4": {
+   "color": "Gris"
+  },
+  "honda-civic-3": {
+   "color": "Azul"
+  },
+  "jeep-renegade-1": {
+   "color": "Verde oliva"
+  },
+  "jeep-renegade-2": {
+   "color": "Rojo"
+  },
+  "jeep-renegade-3": {
+   "color": "Rojo"
+  },
+  "jeep-renegade-4": {
+   "color": "Naranjo"
+  },
+  "jeep-compass-1": {
+   "color": "Rojo"
+  },
+  "jeep-compass-3": {
+   "color": "Plata"
+  },
+  "mg-zs-2": {
+   "color": "Rojo"
+  },
+  "mg-zs-3": {
+   "color": "Rojo"
+  },
+  "mg-zs-4": {
+   "color": "Blanco"
+  },
+  "renault-duster-1": {
+   "color": "Gris oscuro",
+   "drop": [
+    3,
+    4
+   ]
+  },
+  "renault-duster-2": {
+   "color": "Blanco"
+  },
+  "renault-duster-3": {
+   "color": "Blanco"
+  },
+  "bmw-x1-1": {
+   "color": "Plata",
+   "drop": [
+    1
+   ]
+  },
+  "bmw-x1-2": {
+   "color": "Azul"
+  },
+  "bmw-serie-3-1": {
+   "color": "Azul"
+  },
+  "bmw-serie-3-2": {
+   "color": "Negro",
+   "drop": [
+    1,
+    2
+   ]
+  },
+  "bmw-serie-3-4": {
+   "color": "Plata"
+  },
+  "mercedes-benz-clase-c-1": {
+   "color": "Plata"
+  },
+  "mercedes-benz-clase-c-3": {
+   "color": "Plata"
+  },
+  "audi-a3-1": {
+   "color": "Rojo"
+  },
+  "audi-a3-2": {
+   "color": "Rojo"
+  },
+  "volvo-xc60-1": {
+   "color": "Gris oscuro"
+  },
+  "volvo-xc60-2": {
+   "color": "Blanco"
+  },
+  "volvo-xc60-3": {
+   "color": "Plata"
+  }
+ }
+}
